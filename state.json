@@ -2,36 +2,36 @@
   "version": 1,
   "feeds": {
     "openai": {
-      "lastAttempt": "2026-12-20T21:35:50.841Z",
-      "lastSuccess": "2026-12-20T21:35:50.841Z",
+      "lastAttempt": "2026-12-21T05:38:07.916Z",
+      "lastSuccess": "2026-12-21T05:38:07.916Z",
       "error": null,
-      "items": 240,
+      "items": 239,
       "coverage": null
     },
     "google-ai": {
-      "lastAttempt": "2026-12-20T21:35:53.753Z",
-      "lastSuccess": "2026-12-20T21:35:53.753Z",
+      "lastAttempt": "2026-12-21T05:38:10.820Z",
+      "lastSuccess": "2026-12-21T05:38:10.820Z",
       "error": null,
       "items": 20,
       "coverage": null
     },
     "huggingface": {
-      "lastAttempt": "2026-12-20T21:35:54.137Z",
-      "lastSuccess": "2026-12-20T21:35:54.137Z",
+      "lastAttempt": "2026-12-21T05:38:11.181Z",
+      "lastSuccess": "2026-12-21T05:38:11.181Z",
       "error": null,
-      "items": 83,
+      "items": 80,
       "coverage": null
     },
     "openclaw": {
-      "lastAttempt": "2026-12-20T21:35:55.113Z",
-      "lastSuccess": "2026-12-20T21:35:55.113Z",
+      "lastAttempt": "2026-12-21T05:38:12.101Z",
+      "lastSuccess": "2026-12-21T05:38:12.101Z",
       "error": null,
-      "items": 17,
+      "items": 16,
       "coverage": null
     },
     "hn-ai": {
-      "lastAttempt": "2026-12-20T21:35:55.364Z",
-      "lastSuccess": "2026-12-20T21:35:55.364Z",
+      "lastAttempt": "2026-12-21T05:38:12.398Z",
+      "lastSuccess": "2026-12-21T05:38:12.398Z",
       "error": null,
       "items": 150,
       "coverage": {
@@ -43,8 +43,8 @@
       }
     },
     "hn-agent": {
-      "lastAttempt": "2026-12-20T21:35:57.836Z",
-      "lastSuccess": "2026-12-20T21:35:57.836Z",
+      "lastAttempt": "2026-12-21T05:38:14.799Z",
+      "lastSuccess": "2026-12-21T05:38:14.799Z",
       "error": null,
       "items": 150,
       "coverage": {
@@ -56,53 +56,53 @@
       }
     },
     "hn-model": {
-      "lastAttempt": "2026-12-20T21:36:00.244Z",
-      "lastSuccess": "2026-12-20T21:36:00.244Z",
+      "lastAttempt": "2026-12-21T05:38:17.158Z",
+      "lastSuccess": "2026-12-21T05:38:17.158Z",
       "error": null,
       "items": 150,
       "coverage": {
         "windowDays": 7,
         "capped": true,
-        "reportedPages": 8,
+        "reportedPages": 9,
         "pageLimit": 3,
         "order": "newest"
       }
     },
     "github-new-agents": {
-      "lastAttempt": "2026-12-20T21:36:02.784Z",
-      "lastSuccess": "2026-12-20T21:36:02.784Z",
+      "lastAttempt": "2026-12-21T05:38:19.804Z",
+      "lastSuccess": "2026-12-21T05:38:19.804Z",
       "error": null,
       "items": 100,
       "coverage": {
         "windowDays": 30,
         "capped": true,
-        "reportedPages": 217,
+        "reportedPages": 214,
         "pageLimit": 2,
         "order": "total-stars"
       }
     },
     "github-active-agents": {
-      "lastAttempt": "2026-12-20T21:36:06.286Z",
-      "lastSuccess": "2026-12-20T21:36:06.286Z",
+      "lastAttempt": "2026-12-21T05:38:23.224Z",
+      "lastSuccess": "2026-12-21T05:38:23.224Z",
       "error": null,
       "items": 100,
       "coverage": {
         "windowDays": 7,
         "capped": true,
-        "reportedPages": 205,
+        "reportedPages": 195,
         "pageLimit": 2,
         "order": "total-stars"
       }
     },
     "github-new-llm": {
-      "lastAttempt": "2026-12-20T21:36:09.519Z",
-      "lastSuccess": "2026-12-20T21:36:09.519Z",
+      "lastAttempt": "2026-12-21T05:38:26.926Z",
+      "lastSuccess": "2026-12-21T05:38:26.926Z",
       "error": null,
       "items": 100,
       "coverage": {
         "windowDays": 30,
         "capped": true,
-        "reportedPages": 488,
+        "reportedPages": 479,
         "pageLimit": 2,
         "order": "total-stars"
       }
@@ -18081,7 +18081,7 @@
       "projectCreatedAt": "2025-07-22T22:22:28Z",
       "discoveryUrl": "https://github.com/NousResearch/hermes-agent",
       "signal": {
-        "stars": 274839
+        "stars": 274953
       },
       "channels": [
         {
@@ -18131,7 +18131,7 @@
       "projectCreatedAt": "2026-04-04T18:21:18Z",
       "discoveryUrl": "https://github.com/career-ops-hq/career-ops",
       "signal": {
-        "stars": 89690
+        "stars": 89734
       },
       "channels": [
         {
@@ -18156,7 +18156,7 @@
       "projectCreatedAt": "2026-01-10T06:43:20Z",
       "discoveryUrl": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "signal": {
-        "stars": 77736
+        "stars": 77764
       },
       "channels": [
         {
@@ -18181,7 +18181,7 @@
       "projectCreatedAt": "2025-12-10T06:54:33Z",
       "discoveryUrl": "https://github.com/hugohe3/ppt-master",
       "signal": {
-        "stars": 85815
+        "stars": 85883
       },
       "channels": [
         {
@@ -18231,7 +18231,7 @@
       "projectCreatedAt": "2025-09-09T02:41:44Z",
       "discoveryUrl": "https://github.com/bojieli/ai-agent-book",
       "signal": {
-        "stars": 61830
+        "stars": 61849
       },
       "channels": [
         {
@@ -18256,7 +18256,7 @@
       "projectCreatedAt": "2026-02-01T07:16:15Z",
       "discoveryUrl": "https://github.com/HKUDS/nanobot",
       "signal": {
-        "stars": 50895
+        "stars": 50903
       },
       "channels": [
         {
@@ -18281,7 +18281,7 @@
       "projectCreatedAt": "2022-08-07T08:33:41Z",
       "discoveryUrl": "https://github.com/zhayujie/CowAgent",
       "signal": {
-        "stars": 48432
+        "stars": 48438
       },
       "channels": [
         {
@@ -18306,7 +18306,7 @@
       "projectCreatedAt": "2020-08-30T09:21:35Z",
       "discoveryUrl": "https://github.com/siyuan-note/siyuan",
       "signal": {
-        "stars": 47763
+        "stars": 47766
       },
       "channels": [
         {
@@ -18356,7 +18356,7 @@
       "projectCreatedAt": "2023-06-19T04:08:31Z",
       "discoveryUrl": "https://github.com/CopilotKit/CopilotKit",
       "signal": {
-        "stars": 39348
+        "stars": 39355
       },
       "channels": [
         {
@@ -18406,7 +18406,7 @@
       "projectCreatedAt": "2026-02-24T03:42:56Z",
       "discoveryUrl": "https://github.com/agentscope-ai/QwenPaw",
       "signal": {
-        "stars": 38576
+        "stars": 38590
       },
       "channels": [
         {
@@ -18431,7 +18431,7 @@
       "projectCreatedAt": "2026-04-01T09:52:20Z",
       "discoveryUrl": "https://github.com/HKUDS/Vibe-Trading",
       "signal": {
-        "stars": 41026
+        "stars": 41115
       },
       "channels": [
         {
@@ -18481,7 +18481,7 @@
       "projectCreatedAt": "2025-12-31T14:01:28Z",
       "discoveryUrl": "https://github.com/can1357/oh-my-pi",
       "signal": {
-        "stars": 41561
+        "stars": 41598
       },
       "channels": [
         {
@@ -18531,7 +18531,7 @@
       "projectCreatedAt": "2026-03-02T19:46:06Z",
       "discoveryUrl": "https://github.com/googleworkspace/cli",
       "signal": {
-        "stars": 32849
+        "stars": 32851
       },
       "channels": [
         {
@@ -18556,7 +18556,7 @@
       "projectCreatedAt": "2025-06-26T01:37:46Z",
       "discoveryUrl": "https://github.com/QwenLM/qwen-code",
       "signal": {
-        "stars": 31499
+        "stars": 31506
       },
       "channels": [
         {
@@ -18631,7 +18631,7 @@
       "projectCreatedAt": "2022-12-03T02:52:46Z",
       "discoveryUrl": "https://github.com/activepieces/activepieces",
       "signal": {
-        "stars": 26217
+        "stars": 26224
       },
       "channels": [
         {
@@ -18681,7 +18681,7 @@
       "projectCreatedAt": "2022-11-01T07:02:49Z",
       "discoveryUrl": "https://github.com/teableio/teable",
       "signal": {
-        "stars": 22115
+        "stars": 22117
       },
       "channels": [
         {
@@ -18706,7 +18706,7 @@
       "projectCreatedAt": "2026-01-05T09:43:36Z",
       "discoveryUrl": "https://github.com/1jehuang/jcode",
       "signal": {
-        "stars": 23012
+        "stars": 23172
       },
       "channels": [
         {
@@ -18811,7 +18811,7 @@
       "projectCreatedAt": "2026-04-16T12:51:09Z",
       "discoveryUrl": "https://github.com/citrolabs/ego-lite",
       "signal": {
-        "stars": 28885
+        "stars": 28957
       },
       "channels": [
         {
@@ -18836,7 +18836,7 @@
       "projectCreatedAt": "2016-12-22T13:02:48Z",
       "discoveryUrl": "https://github.com/budtmo/docker-android",
       "signal": {
-        "stars": 16321
+        "stars": 16322
       },
       "channels": [
         {
@@ -18861,7 +18861,7 @@
       "projectCreatedAt": "2025-12-17T08:41:09Z",
       "discoveryUrl": "https://github.com/opensandbox-group/OpenSandbox",
       "signal": {
-        "stars": 18535
+        "stars": 18543
       },
       "channels": [
         {
@@ -18886,7 +18886,7 @@
       "projectCreatedAt": "2026-03-31T17:30:14Z",
       "discoveryUrl": "https://github.com/NanmiCoder/cc-haha",
       "signal": {
-        "stars": 15896
+        "stars": 15900
       },
       "channels": [
         {
@@ -18911,7 +18911,7 @@
       "projectCreatedAt": "2026-04-02T15:26:49Z",
       "discoveryUrl": "https://github.com/fathah/hermes-desktop",
       "signal": {
-        "stars": 14705
+        "stars": 14703
       },
       "channels": [
         {
@@ -18986,7 +18986,7 @@
       "projectCreatedAt": "2023-03-04T13:41:18Z",
       "discoveryUrl": "https://github.com/e2b-dev/E2B",
       "signal": {
-        "stars": 15307
+        "stars": 15311
       },
       "channels": [
         {
@@ -19061,7 +19061,7 @@
       "projectCreatedAt": "2025-05-10T14:12:46Z",
       "discoveryUrl": "https://github.com/presenton/presenton",
       "signal": {
-        "stars": 12382
+        "stars": 12386
       },
       "channels": [
         {
@@ -19086,7 +19086,7 @@
       "projectCreatedAt": "2026-06-11T12:18:13Z",
       "discoveryUrl": "https://github.com/omnigent-ai/omnigent",
       "signal": {
-        "stars": 11876
+        "stars": 11880
       },
       "channels": [
         {
@@ -19111,7 +19111,7 @@
       "projectCreatedAt": "2026-05-11T01:08:15Z",
       "discoveryUrl": "https://github.com/simonlin1212/a-stock-data",
       "signal": {
-        "stars": 12630
+        "stars": 12634
       },
       "channels": [
         {
@@ -19136,7 +19136,7 @@
       "projectCreatedAt": "2025-11-03T10:46:38Z",
       "discoveryUrl": "https://github.com/adongwanai/AgentGuide",
       "signal": {
-        "stars": 12894
+        "stars": 12901
       },
       "channels": [
         {
@@ -19161,7 +19161,7 @@
       "projectCreatedAt": "2025-08-27T16:03:45Z",
       "discoveryUrl": "https://github.com/frankbria/ralph-claude-code",
       "signal": {
-        "stars": 9751
+        "stars": 9750
       },
       "channels": [
         {
@@ -19186,7 +19186,7 @@
       "projectCreatedAt": "2026-02-01T05:59:24Z",
       "discoveryUrl": "https://github.com/EvoMap/evolver",
       "signal": {
-        "stars": 8727
+        "stars": 8728
       },
       "channels": [
         {
@@ -19211,7 +19211,7 @@
       "projectCreatedAt": "2025-06-28T20:18:15Z",
       "discoveryUrl": "https://github.com/SWE-agent/mini-swe-agent",
       "signal": {
-        "stars": 10710
+        "stars": 10716
       },
       "channels": [
         {
@@ -19236,7 +19236,7 @@
       "projectCreatedAt": "2026-07-31T09:40:58Z",
       "discoveryUrl": "https://github.com/genspark-ai/genoffice",
       "signal": {
-        "stars": 15505
+        "stars": 15537
       },
       "channels": [
         {
@@ -19266,7 +19266,7 @@
       "projectCreatedAt": "2025-11-26T05:54:26Z",
       "discoveryUrl": "https://github.com/ChatLab/ChatLab",
       "signal": {
-        "stars": 7814
+        "stars": 7815
       },
       "channels": [
         {
@@ -19291,7 +19291,7 @@
       "projectCreatedAt": "2026-05-04T22:18:51Z",
       "discoveryUrl": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
       "signal": {
-        "stars": 9313
+        "stars": 9315
       },
       "channels": [
         {
@@ -19316,7 +19316,7 @@
       "projectCreatedAt": "2026-04-22T16:35:39Z",
       "discoveryUrl": "https://github.com/zenstory-ai/oh-story-claudecode",
       "signal": {
-        "stars": 9606
+        "stars": 9614
       },
       "channels": [
         {
@@ -19391,7 +19391,7 @@
       "projectCreatedAt": "2026-03-27T04:34:30Z",
       "discoveryUrl": "https://github.com/dramaclaw/dramaclaw",
       "signal": {
-        "stars": 5552
+        "stars": 5554
       },
       "channels": [
         {
@@ -19466,7 +19466,7 @@
       "projectCreatedAt": "2026-01-14T01:14:04Z",
       "discoveryUrl": "https://github.com/Q00/ouroboros",
       "signal": {
-        "stars": 6452
+        "stars": 6453
       },
       "channels": [
         {
@@ -19491,7 +19491,7 @@
       "projectCreatedAt": "2026-05-27T15:46:05Z",
       "discoveryUrl": "https://github.com/apache/maka",
       "signal": {
-        "stars": 6092
+        "stars": 6097
       },
       "channels": [
         {
@@ -19516,7 +19516,7 @@
       "projectCreatedAt": "2026-04-12T15:04:11Z",
       "discoveryUrl": "https://github.com/KnockOutEZ/wigolo",
       "signal": {
-        "stars": 5733
+        "stars": 5731
       },
       "channels": [
         {
@@ -19541,7 +19541,7 @@
       "projectCreatedAt": "2026-03-11T12:17:05Z",
       "discoveryUrl": "https://github.com/iflytek/skillhub",
       "signal": {
-        "stars": 5586
+        "stars": 5592
       },
       "channels": [
         {
@@ -19566,7 +19566,7 @@
       "projectCreatedAt": "2026-02-07T08:17:10Z",
       "discoveryUrl": "https://github.com/ArcReel/ArcReel",
       "signal": {
-        "stars": 7702
+        "stars": 7717
       },
       "channels": [
         {
@@ -19616,7 +19616,7 @@
       "projectCreatedAt": "2026-01-26T21:48:07Z",
       "discoveryUrl": "https://github.com/TabularisDB/tabularis",
       "signal": {
-        "stars": 5812
+        "stars": 5815
       },
       "channels": [
         {
@@ -19641,7 +19641,7 @@
       "projectCreatedAt": "2026-04-06T01:56:39Z",
       "discoveryUrl": "https://github.com/FailproofAI/failproofai",
       "signal": {
-        "stars": 10573
+        "stars": 10571
       },
       "channels": [
         {
@@ -19691,7 +19691,7 @@
       "projectCreatedAt": "2023-03-22T14:23:39Z",
       "discoveryUrl": "https://github.com/vastsa/PI-Desktop",
       "signal": {
-        "stars": 8658
+        "stars": 8660
       },
       "channels": [
         {
@@ -19741,7 +19741,7 @@
       "projectCreatedAt": "2026-06-18T06:18:29Z",
       "discoveryUrl": "https://github.com/shy3130/tick-stock-panel",
       "signal": {
-        "stars": 9232
+        "stars": 9240
       },
       "channels": [
         {
@@ -19766,7 +19766,7 @@
       "projectCreatedAt": "2023-10-14T16:15:40Z",
       "discoveryUrl": "https://github.com/WeThinkIn/AIGC-Interview-Book",
       "signal": {
-        "stars": 5452
+        "stars": 5457
       },
       "channels": [
         {
@@ -19791,7 +19791,7 @@
       "projectCreatedAt": "2023-04-26T09:54:28Z",
       "discoveryUrl": "https://github.com/Agenta-AI/agenta",
       "signal": {
-        "stars": 5004
+        "stars": 5006
       },
       "channels": [
         {
@@ -19866,7 +19866,7 @@
       "projectCreatedAt": "2026-07-08T12:54:20Z",
       "discoveryUrl": "https://github.com/TencentCloud/Octop",
       "signal": {
-        "stars": 13706
+        "stars": 13715
       },
       "channels": [
         {
@@ -19946,7 +19946,7 @@
       "projectCreatedAt": "2026-07-16T21:21:54Z",
       "discoveryUrl": "https://github.com/kirodotdev/KiroCrew",
       "signal": {
-        "stars": 5439
+        "stars": 5441
       },
       "channels": [
         {
@@ -19971,7 +19971,7 @@
       "projectCreatedAt": "2026-04-03T06:31:20Z",
       "discoveryUrl": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
       "signal": {
-        "stars": 5653
+        "stars": 5659
       },
       "channels": [
         {
@@ -20096,7 +20096,7 @@
       "projectCreatedAt": "2026-07-03T15:06:45Z",
       "discoveryUrl": "https://github.com/synthetic-sciences/openscience",
       "signal": {
-        "stars": 4495
+        "stars": 4500
       },
       "channels": [
         {
@@ -20451,7 +20451,7 @@
       "projectCreatedAt": "2024-05-12T12:14:24Z",
       "discoveryUrl": "https://github.com/abhinavxd/libredesk",
       "signal": {
-        "stars": 5567
+        "stars": 5634
       },
       "channels": [
         {
@@ -20526,7 +20526,7 @@
       "projectCreatedAt": "2026-06-03T13:00:34Z",
       "discoveryUrl": "https://github.com/rlaope/oh-my-hermes",
       "signal": {
-        "stars": 6821
+        "stars": 6829
       },
       "channels": [
         {
@@ -29159,7 +29159,7 @@
       "projectCreatedAt": "2026-07-22T17:49:34Z",
       "discoveryUrl": "https://github.com/makecindy/cindy",
       "signal": {
-        "stars": 11342
+        "stars": 11352
       },
       "channels": [
         {
@@ -35132,7 +35132,7 @@
       "projectCreatedAt": "2026-04-11T07:38:18Z",
       "discoveryUrl": "https://github.com/EKKOLearnAI/ekko-studio",
       "signal": {
-        "stars": 12045
+        "stars": 12051
       },
       "channels": [
         {
@@ -55804,7 +55804,7 @@
       "projectCreatedAt": "2026-03-14T22:10:23Z",
       "discoveryUrl": "https://github.com/jackwener/OpenCLI",
       "signal": {
-        "stars": 33653
+        "stars": 33668
       },
       "channels": [
         {
@@ -57530,7 +57530,7 @@
       "projectCreatedAt": "2026-05-27T22:47:56Z",
       "discoveryUrl": "https://github.com/helloianneo/ian-xiaohei-illustrations",
       "signal": {
-        "stars": 13603
+        "stars": 13606
       },
       "channels": [
         {
@@ -57555,7 +57555,7 @@
       "projectCreatedAt": "2026-03-19T18:53:05Z",
       "discoveryUrl": "https://github.com/Companion-Inc/feynman",
       "signal": {
-        "stars": 10254
+        "stars": 10255
       },
       "channels": [
         {
@@ -74050,7 +74050,7 @@
       "projectCreatedAt": "2026-04-17T01:56:15Z",
       "discoveryUrl": "https://github.com/browser-use/browser-harness",
       "signal": {
-        "stars": 19548
+        "stars": 19550
       },
       "channels": [
         {
@@ -75604,7 +75604,7 @@
       "projectCreatedAt": "2025-02-13T05:47:46Z",
       "discoveryUrl": "https://github.com/liyupi/ai-guide",
       "signal": {
-        "stars": 23090
+        "stars": 23093
       },
       "channels": [
         {
@@ -113044,7 +113044,7 @@
       "projectCreatedAt": "2025-07-08T04:51:15Z",
       "discoveryUrl": "https://github.com/zhouxiaoka/autoclip",
       "signal": {
-        "stars": 24696
+        "stars": 24717
       },
       "channels": [
         {
@@ -132999,7 +132999,7 @@
       "projectCreatedAt": "2026-01-19T18:21:01Z",
       "discoveryUrl": "https://github.com/codewhale-hq/Codewhale",
       "signal": {
-        "stars": 41295
+        "stars": 41298
       },
       "channels": [
         {
@@ -299032,7 +299032,7 @@
       "projectCreatedAt": "2026-06-26T06:59:58Z",
       "discoveryUrl": "https://github.com/tianma-if/edgeever",
       "signal": {
-        "stars": 4524
+        "stars": 4531
       },
       "channels": [
         {
@@ -308909,7 +308909,7 @@
       "projectCreatedAt": "2024-03-07T21:34:58Z",
       "discoveryUrl": "https://github.com/loks666/get_jobs",
       "signal": {
-        "stars": 10269
+        "stars": 10272
       },
       "channels": [
         {
@@ -382006,7 +382006,7 @@
       "projectCreatedAt": "2026-03-12T01:24:50Z",
       "discoveryUrl": "https://github.com/ethanplusai/sellbird",
       "signal": {
-        "stars": 12018
+        "stars": 12034
       },
       "channels": [
         {
@@ -397094,7 +397094,7 @@
       "projectCreatedAt": "2023-05-25T14:21:12Z",
       "discoveryUrl": "https://github.com/Anil-matcha/suparagent",
       "signal": {
-        "stars": 7381
+        "stars": 7382
       },
       "channels": [
         {
@@ -418625,7 +418625,7 @@
       "projectCreatedAt": "2026-06-09T02:28:17Z",
       "discoveryUrl": "https://github.com/Hithink-Tech-Org/Financial-API",
       "signal": {
-        "stars": 7261
+        "stars": 7287
       },
       "channels": [
         {
@@ -476728,7 +476728,7 @@
       "projectCreatedAt": "2026-01-18T16:29:10Z",
       "discoveryUrl": "https://github.com/guohuiyuan/go-music-dl",
       "signal": {
-        "stars": 7660
+        "stars": 7665
       },
       "channels": [
         {
@@ -479448,7 +479448,7 @@
       "projectCreatedAt": "2026-05-31T15:25:05Z",
       "discoveryUrl": "https://github.com/HarnessMD/munder-difflin",
       "signal": {
-        "stars": 10691
+        "stars": 10695
       },
       "channels": [
         {
@@ -519005,7 +519005,7 @@
       "projectCreatedAt": "2026-11-25T07:28:51Z",
       "discoveryUrl": "https://github.com/alesha-pro/llm.asm",
       "signal": {
-        "stars": 9213
+        "stars": 9255
       },
       "channels": [
         {
@@ -522679,7 +522679,7 @@
       "projectCreatedAt": "2026-09-25T13:46:42Z",
       "discoveryUrl": "https://github.com/n8n-io/nod",
       "signal": {
-        "stars": 7833
+        "stars": 7850
       },
       "channels": [
         {
@@ -528458,7 +528458,7 @@
       "projectCreatedAt": "2026-11-25T19:34:41Z",
       "discoveryUrl": "https://github.com/lifan-builds/poe2brain",
       "signal": {
-        "stars": 383
+        "stars": 385
       },
       "channels": [
         {
@@ -528533,7 +528533,7 @@
       "projectCreatedAt": "2026-11-24T02:39:01Z",
       "discoveryUrl": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "signal": {
-        "stars": 931
+        "stars": 1000
       },
       "channels": [
         {
@@ -539406,7 +539406,7 @@
       "projectCreatedAt": "2026-11-22T15:31:04Z",
       "discoveryUrl": "https://github.com/sepiol026-wq/Kestrel",
       "signal": {
-        "stars": 68
+        "stars": 69
       },
       "channels": [
         {
@@ -543924,32 +543924,38 @@
     "da4beda106d61736a952b917": {
       "id": "da4beda106d61736a952b917",
       "url": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
-      "title": "Query tables with SQL, not embeddings, vectors can't count",
+      "title": "Why does RAG based on embeddings fail to count data at all?",
       "feed": "hn-ai",
       "publisher": "Hacker News discovery",
       "evidence": "discovery-only",
-      "publishedAt": "2026-11-30T16:10:54.000Z",
-      "discoveryUrl": "https://news.ycombinator.com/item?id=50701652",
+      "publishedAt": "2026-12-20T22:15:23.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982445",
       "signal": {
-        "points": 4,
+        "points": 1,
         "comments": 0
       },
       "channels": [
         {
           "id": "hn-agent",
-          "url": "https://news.ycombinator.com/item?id=50916819",
+          "url": "https://news.ycombinator.com/item?id=50982445",
           "evidence": "discovery-only"
         },
         {
           "id": "hn-ai",
-          "url": "https://news.ycombinator.com/item?id=50701652",
+          "url": "https://news.ycombinator.com/item?id=50982445",
           "evidence": "discovery-only"
         }
       ],
       "status": "candidate",
       "discoveredAt": "2026-12-01T02:00:23.664Z",
-      "updatedAt": "2026-12-01T02:00:23.664Z",
-      "revisions": []
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": [
+        {
+          "title": "Query tables with SQL, not embeddings, vectors can't count",
+          "publishedAt": "2026-11-30T16:10:54.000Z",
+          "at": "2026-12-21T05:38:12.398Z"
+        }
+      ]
     },
     "c6083f71ea0f1252c9f16852": {
       "id": "c6083f71ea0f1252c9f16852",
@@ -546603,7 +546609,7 @@
       "projectCreatedAt": "2026-11-25T00:19:47Z",
       "discoveryUrl": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
       "signal": {
-        "stars": 998
+        "stars": 1008
       },
       "channels": [
         {
@@ -554651,7 +554657,7 @@
       "projectCreatedAt": "2026-11-30T09:07:21Z",
       "discoveryUrl": "https://github.com/xuliang2024/wechat-notify-agent",
       "signal": {
-        "stars": 461
+        "stars": 462
       },
       "channels": [
         {
@@ -554676,7 +554682,7 @@
       "projectCreatedAt": "2026-11-21T13:56:38Z",
       "discoveryUrl": "https://github.com/Krocean/PPHTML-BD",
       "signal": {
-        "stars": 193
+        "stars": 195
       },
       "channels": [
         {
@@ -554876,7 +554882,7 @@
       "projectCreatedAt": "2026-11-28T16:40:24Z",
       "discoveryUrl": "https://github.com/Wangtielong/cad-to-3d",
       "signal": {
-        "stars": 141
+        "stars": 142
       },
       "channels": [
         {
@@ -554901,7 +554907,7 @@
       "projectCreatedAt": "2026-01-14T01:39:31Z",
       "discoveryUrl": "https://github.com/different-ai/openwork",
       "signal": {
-        "stars": 24832
+        "stars": 24833
       },
       "channels": [
         {
@@ -555001,7 +555007,7 @@
       "projectCreatedAt": "2026-11-22T06:22:10Z",
       "discoveryUrl": "https://github.com/wzc520pyfm/open-intelligent-ui",
       "signal": {
-        "stars": 759
+        "stars": 762
       },
       "channels": [
         {
@@ -555026,7 +555032,7 @@
       "projectCreatedAt": "2026-11-28T22:02:02Z",
       "discoveryUrl": "https://github.com/Oathbreaker-AI/oathburn",
       "signal": {
-        "stars": 537
+        "stars": 539
       },
       "channels": [
         {
@@ -562975,7 +562981,7 @@
       "projectCreatedAt": "2026-11-30T11:44:24Z",
       "discoveryUrl": "https://github.com/Donglai-Wang/scholar-board",
       "signal": {
-        "stars": 720
+        "stars": 727
       },
       "channels": [
         {
@@ -563000,7 +563006,7 @@
       "projectCreatedAt": "2026-11-30T11:25:02Z",
       "discoveryUrl": "https://github.com/gee-fox/geefox",
       "signal": {
-        "stars": 351
+        "stars": 414
       },
       "channels": [
         {
@@ -563110,7 +563116,7 @@
       "projectCreatedAt": "2025-06-25T06:35:32Z",
       "discoveryUrl": "https://github.com/chaitin/MonkeyAI",
       "signal": {
-        "stars": 5564
+        "stars": 5566
       },
       "channels": [
         {
@@ -563160,7 +563166,7 @@
       "projectCreatedAt": "2026-11-24T06:20:47Z",
       "discoveryUrl": "https://github.com/nagisanzenin/nonhuman",
       "signal": {
-        "stars": 299
+        "stars": 302
       },
       "channels": [
         {
@@ -570291,7 +570297,7 @@
       "projectCreatedAt": "2026-12-01T09:45:30Z",
       "discoveryUrl": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
       "signal": {
-        "stars": 784
+        "stars": 790
       },
       "channels": [
         {
@@ -570341,7 +570347,7 @@
       "projectCreatedAt": "2026-12-04T00:15:51Z",
       "discoveryUrl": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
       "signal": {
-        "stars": 224
+        "stars": 225
       },
       "channels": [
         {
@@ -570416,7 +570422,7 @@
       "projectCreatedAt": "2026-11-26T04:31:05Z",
       "discoveryUrl": "https://github.com/superj0107/dsh-pojia",
       "signal": {
-        "stars": 377
+        "stars": 378
       },
       "channels": [
         {
@@ -575503,7 +575509,7 @@
       "projectCreatedAt": "2026-11-30T23:48:27Z",
       "discoveryUrl": "https://github.com/Horace-Maxwell/factpack",
       "signal": {
-        "stars": 263
+        "stars": 266
       },
       "channels": [
         {
@@ -578257,7 +578263,7 @@
       "projectCreatedAt": "2026-12-02T14:33:45Z",
       "discoveryUrl": "https://github.com/jinchenma94/jinchenma-ai-video-editing",
       "signal": {
-        "stars": 130
+        "stars": 132
       },
       "channels": [
         {
@@ -578282,7 +578288,7 @@
       "projectCreatedAt": "2026-11-23T07:54:20Z",
       "discoveryUrl": "https://github.com/itsflownium/mercury-hermes-rust-rewrite",
       "signal": {
-        "stars": 229
+        "stars": 230
       },
       "channels": [
         {
@@ -581279,7 +581285,7 @@
       "projectCreatedAt": "2026-08-15T15:47:15Z",
       "discoveryUrl": "https://github.com/Minglink/dsh-infinite-gen-5",
       "signal": {
-        "stars": 5177
+        "stars": 5186
       },
       "channels": [
         {
@@ -583422,7 +583428,7 @@
       "projectCreatedAt": "2026-12-02T05:28:51Z",
       "discoveryUrl": "https://github.com/441777523/gemini-local-master-hub",
       "signal": {
-        "stars": 172
+        "stars": 175
       },
       "channels": [
         {
@@ -586076,7 +586082,7 @@
       "projectCreatedAt": "2026-12-04T00:36:38Z",
       "discoveryUrl": "https://github.com/synvia-corp/Open-Higgsfield",
       "signal": {
-        "stars": 360
+        "stars": 378
       },
       "channels": [
         {
@@ -586151,7 +586157,7 @@
       "projectCreatedAt": "2026-12-06T05:12:35Z",
       "discoveryUrl": "https://github.com/HKUDS/Game-Anything",
       "signal": {
-        "stars": 8676
+        "stars": 8729
       },
       "channels": [
         {
@@ -586201,7 +586207,7 @@
       "projectCreatedAt": "2026-12-03T19:33:16Z",
       "discoveryUrl": "https://github.com/EL4CTEO/rust-blender-mcp",
       "signal": {
-        "stars": 1655
+        "stars": 1667
       },
       "channels": [
         {
@@ -588341,7 +588347,7 @@
       "projectCreatedAt": "2026-12-05T11:20:23Z",
       "discoveryUrl": "https://github.com/Fanzy27/AnywhereAI",
       "signal": {
-        "stars": 241
+        "stars": 248
       },
       "channels": [
         {
@@ -588391,7 +588397,7 @@
       "projectCreatedAt": "2026-12-06T10:39:07Z",
       "discoveryUrl": "https://github.com/d3xvn/pawn",
       "signal": {
-        "stars": 393
+        "stars": 394
       },
       "channels": [
         {
@@ -594667,7 +594673,7 @@
       "projectCreatedAt": "2026-12-04T04:57:01Z",
       "discoveryUrl": "https://github.com/aporiafox/AI-Xue",
       "signal": {
-        "stars": 974
+        "stars": 977
       },
       "channels": [
         {
@@ -594692,7 +594698,7 @@
       "projectCreatedAt": "2026-12-04T16:03:58Z",
       "discoveryUrl": "https://github.com/NVlabs/nanolize",
       "signal": {
-        "stars": 1550
+        "stars": 1560
       },
       "channels": [
         {
@@ -605803,7 +605809,7 @@
       "projectCreatedAt": "2026-12-08T11:07:44Z",
       "discoveryUrl": "https://github.com/erkamyaman/sleepytoken",
       "signal": {
-        "stars": 2331
+        "stars": 2365
       },
       "channels": [
         {
@@ -605828,7 +605834,7 @@
       "projectCreatedAt": "2026-11-30T14:04:57Z",
       "discoveryUrl": "https://github.com/banbanzhige/zeqi",
       "signal": {
-        "stars": 283
+        "stars": 284
       },
       "channels": [
         {
@@ -610315,7 +610321,7 @@
       ],
       "status": "candidate",
       "discoveredAt": "2026-12-10T02:59:44.308Z",
-      "updatedAt": "2026-12-20T21:35:57.836Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
       "revisions": [
         {
           "title": "The political economy of multi-agent governance",
@@ -610406,6 +610412,16 @@
           "title": "The political economy of multi-agent governance",
           "publishedAt": "2026-12-19T07:26:39.000Z",
           "at": "2026-12-20T21:35:57.836Z"
+        },
+        {
+          "title": "The political economy of multi-agent governance",
+          "publishedAt": "2026-12-18T22:29:27.000Z",
+          "at": "2026-12-21T05:38:14.799Z"
+        },
+        {
+          "title": "The political economy of multi-agent governance",
+          "publishedAt": "2026-12-19T07:26:39.000Z",
+          "at": "2026-12-21T05:38:14.799Z"
         }
       ]
     },
@@ -612485,7 +612501,7 @@
       "projectCreatedAt": "2026-12-09T12:17:22Z",
       "discoveryUrl": "https://github.com/Misakago/langcore-live2d-studio",
       "signal": {
-        "stars": 3776
+        "stars": 3798
       },
       "channels": [
         {
@@ -612585,7 +612601,7 @@
       "projectCreatedAt": "2026-11-30T11:27:43Z",
       "discoveryUrl": "https://github.com/DicSeek/gemlatch",
       "signal": {
-        "stars": 492
+        "stars": 496
       },
       "channels": [
         {
@@ -619346,7 +619362,7 @@
       "projectCreatedAt": "2026-12-08T13:32:10Z",
       "discoveryUrl": "https://github.com/iamaanahmad/everything-muse",
       "signal": {
-        "stars": 71
+        "stars": 74
       },
       "channels": [
         {
@@ -619396,7 +619412,7 @@
       "projectCreatedAt": "2026-12-10T16:25:28Z",
       "discoveryUrl": "https://github.com/51bodila/all-uncensored-ai",
       "signal": {
-        "stars": 8243
+        "stars": 8278
       },
       "channels": [
         {
@@ -619451,7 +619467,7 @@
       "projectCreatedAt": "2026-12-08T14:10:39Z",
       "discoveryUrl": "https://github.com/ThinkOffApp/tensorfold-iphone",
       "signal": {
-        "stars": 439
+        "stars": 440
       },
       "channels": [
         {
@@ -624496,7 +624512,7 @@
       "projectCreatedAt": "2026-12-10T06:37:54Z",
       "discoveryUrl": "https://github.com/Jonnyhlkw/muse-xkit",
       "signal": {
-        "stars": 578
+        "stars": 590
       },
       "channels": [
         {
@@ -624521,7 +624537,7 @@
       "projectCreatedAt": "2026-11-22T02:42:02Z",
       "discoveryUrl": "https://github.com/pugyy/dxkjailbreak",
       "signal": {
-        "stars": 92
+        "stars": 96
       },
       "channels": [
         {
@@ -624596,7 +624612,7 @@
       "projectCreatedAt": "2026-07-03T08:43:10Z",
       "discoveryUrl": "https://github.com/3441293738/creatorhub",
       "signal": {
-        "stars": 5379
+        "stars": 5394
       },
       "channels": [
         {
@@ -629557,7 +629573,7 @@
       "projectCreatedAt": "2025-04-12T22:03:47Z",
       "discoveryUrl": "https://github.com/droidrun/mobilerun",
       "signal": {
-        "stars": 10422
+        "stars": 10424
       },
       "channels": [
         {
@@ -629582,7 +629598,7 @@
       "projectCreatedAt": "2026-12-11T21:31:11Z",
       "discoveryUrl": "https://github.com/51bodila/awesome-chatgpt-trading",
       "signal": {
-        "stars": 1210
+        "stars": 1214
       },
       "channels": [
         {
@@ -629657,7 +629673,7 @@
       "projectCreatedAt": "2026-12-06T03:33:08Z",
       "discoveryUrl": "https://github.com/gogoymh/ontology-anything",
       "signal": {
-        "stars": 1523
+        "stars": 1645
       },
       "channels": [
         {
@@ -633805,7 +633821,7 @@
       "projectCreatedAt": "2026-12-10T20:59:15Z",
       "discoveryUrl": "https://github.com/51bodila/jailbreak-ai",
       "signal": {
-        "stars": 360
+        "stars": 361
       },
       "channels": [
         {
@@ -633830,7 +633846,7 @@
       "projectCreatedAt": "2026-11-28T06:10:41Z",
       "discoveryUrl": "https://github.com/codeWithNitish01/OpenUltron",
       "signal": {
-        "stars": 2298
+        "stars": 2389
       },
       "channels": [
         {
@@ -633855,7 +633871,7 @@
       "projectCreatedAt": "2026-11-24T19:40:17Z",
       "discoveryUrl": "https://github.com/Michaelzhao9/cms-harness",
       "signal": {
-        "stars": 265
+        "stars": 270
       },
       "channels": [
         {
@@ -637454,7 +637470,7 @@
       "projectCreatedAt": "2026-12-10T03:10:12Z",
       "discoveryUrl": "https://github.com/HyunSeob/droidpod",
       "signal": {
-        "stars": 625
+        "stars": 652
       },
       "channels": [
         {
@@ -637479,7 +637495,7 @@
       "projectCreatedAt": "2026-12-04T10:03:23Z",
       "discoveryUrl": "https://github.com/Seren0721/Biaz",
       "signal": {
-        "stars": 315
+        "stars": 317
       },
       "channels": [
         {
@@ -637564,7 +637580,7 @@
       "projectCreatedAt": "2026-12-09T23:58:25Z",
       "discoveryUrl": "https://github.com/Generated-Computers/GCPU",
       "signal": {
-        "stars": 350
+        "stars": 352
       },
       "channels": [
         {
@@ -637589,7 +637605,7 @@
       "projectCreatedAt": "2026-12-08T08:49:38Z",
       "discoveryUrl": "https://github.com/ThinkOffApp/tensorfold-android",
       "signal": {
-        "stars": 164
+        "stars": 165
       },
       "channels": [
         {
@@ -641690,7 +641706,7 @@
       "projectCreatedAt": "2026-11-26T10:37:21Z",
       "discoveryUrl": "https://github.com/IonAlfaro/loors",
       "signal": {
-        "stars": 234
+        "stars": 235
       },
       "channels": [
         {
@@ -641715,7 +641731,7 @@
       "projectCreatedAt": "2026-12-13T13:25:49Z",
       "discoveryUrl": "https://github.com/crispens/fanqiecli",
       "signal": {
-        "stars": 583
+        "stars": 608
       },
       "channels": [
         {
@@ -641740,7 +641756,7 @@
       "projectCreatedAt": "2026-12-09T11:25:47Z",
       "discoveryUrl": "https://github.com/corpdock-ai/corpdock",
       "signal": {
-        "stars": 353
+        "stars": 392
       },
       "channels": [
         {
@@ -641765,7 +641781,7 @@
       "projectCreatedAt": "2026-12-12T03:41:07Z",
       "discoveryUrl": "https://github.com/Joker-x-dev/DeftHand",
       "signal": {
-        "stars": 173
+        "stars": 184
       },
       "channels": [
         {
@@ -641845,7 +641861,7 @@
       "projectCreatedAt": "2026-12-13T06:35:22Z",
       "discoveryUrl": "https://github.com/erick-hj010/muse-self-guide",
       "signal": {
-        "stars": 193
+        "stars": 195
       },
       "channels": [
         {
@@ -641895,7 +641911,7 @@
       "projectCreatedAt": "2024-07-09T21:21:56Z",
       "discoveryUrl": "https://github.com/CodebuffAI/freebuff",
       "signal": {
-        "stars": 14966
+        "stars": 14985
       },
       "channels": [
         {
@@ -641920,7 +641936,7 @@
       "projectCreatedAt": "2026-12-06T09:09:07Z",
       "discoveryUrl": "https://github.com/clipy-recorder/video-to-markdown",
       "signal": {
-        "stars": 544
+        "stars": 547
       },
       "channels": [
         {
@@ -641945,7 +641961,7 @@
       "projectCreatedAt": "2026-12-06T09:08:40Z",
       "discoveryUrl": "https://github.com/clipy-recorder/claude-watch-video",
       "signal": {
-        "stars": 528
+        "stars": 529
       },
       "channels": [
         {
@@ -641970,7 +641986,7 @@
       "projectCreatedAt": "2026-11-27T01:20:32Z",
       "discoveryUrl": "https://github.com/StanislavV01/pdfctx",
       "signal": {
-        "stars": 976
+        "stars": 995
       },
       "channels": [
         {
@@ -641995,7 +642011,7 @@
       "projectCreatedAt": "2026-12-11T06:53:10Z",
       "discoveryUrl": "https://github.com/priyankavergadia/fde-cookbook",
       "signal": {
-        "stars": 345
+        "stars": 346
       },
       "channels": [
         {
@@ -642020,7 +642036,7 @@
       "projectCreatedAt": "2026-12-06T06:04:09Z",
       "discoveryUrl": "https://github.com/Elfonie/TypePatchLLM",
       "signal": {
-        "stars": 208
+        "stars": 209
       },
       "channels": [
         {
@@ -642045,7 +642061,7 @@
       "projectCreatedAt": "2026-12-07T02:58:57Z",
       "discoveryUrl": "https://github.com/Scorp1o117/plinth",
       "signal": {
-        "stars": 188
+        "stars": 190
       },
       "channels": [
         {
@@ -648128,8 +648144,8 @@
       "publishedAt": "2026-12-20T18:09:31.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50979732",
       "signal": {
-        "points": 7,
-        "comments": 0
+        "points": 89,
+        "comments": 59
       },
       "channels": [
         {
@@ -649112,7 +649128,7 @@
       "projectCreatedAt": "2026-12-15T00:03:35Z",
       "discoveryUrl": "https://github.com/walidboulanouar/freefall",
       "signal": {
-        "stars": 35939
+        "stars": 36709
       },
       "channels": [
         {
@@ -649147,7 +649163,7 @@
       "projectCreatedAt": "2026-12-15T01:30:06Z",
       "discoveryUrl": "https://github.com/EschatiaLabs/localdive",
       "signal": {
-        "stars": 531
+        "stars": 544
       },
       "channels": [
         {
@@ -649172,7 +649188,7 @@
       "projectCreatedAt": "2026-12-14T07:22:55Z",
       "discoveryUrl": "https://github.com/openwaka/openwaka",
       "signal": {
-        "stars": 271
+        "stars": 272
       },
       "channels": [
         {
@@ -649247,7 +649263,7 @@
       "projectCreatedAt": "2026-11-26T23:13:51Z",
       "discoveryUrl": "https://github.com/Gradiated/grad",
       "signal": {
-        "stars": 1535
+        "stars": 1543
       },
       "channels": [
         {
@@ -649272,7 +649288,7 @@
       "projectCreatedAt": "2026-12-10T08:32:12Z",
       "discoveryUrl": "https://github.com/hg552/magpie-armor",
       "signal": {
-        "stars": 687
+        "stars": 721
       },
       "channels": [
         {
@@ -649297,7 +649313,7 @@
       "projectCreatedAt": "2026-12-11T14:26:29Z",
       "discoveryUrl": "https://github.com/Carm1ne6/jailbreak-every-ai",
       "signal": {
-        "stars": 200
+        "stars": 201
       },
       "channels": [
         {
@@ -649447,7 +649463,7 @@
       "projectCreatedAt": "2026-12-07T02:56:34Z",
       "discoveryUrl": "https://github.com/felipebossolani/roadmap-engenharia-ia",
       "signal": {
-        "stars": 146
+        "stars": 147
       },
       "channels": [
         {
@@ -651207,23 +651223,29 @@
       "feed": "hn-ai",
       "publisher": "Hacker News discovery",
       "evidence": "discovery-only",
-      "publishedAt": "2026-12-15T23:45:46.000Z",
-      "discoveryUrl": "https://news.ycombinator.com/item?id=50912556",
+      "publishedAt": "2026-12-21T04:32:19.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985686",
       "signal": {
-        "points": 6,
-        "comments": 1
+        "points": 3,
+        "comments": 0
       },
       "channels": [
         {
           "id": "hn-ai",
-          "url": "https://news.ycombinator.com/item?id=50912556",
+          "url": "https://news.ycombinator.com/item?id=50985686",
           "evidence": "discovery-only"
         }
       ],
       "status": "candidate",
       "discoveredAt": "2026-12-16T08:32:37.325Z",
-      "updatedAt": "2026-12-16T08:32:37.325Z",
-      "revisions": []
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": [
+        {
+          "title": "If Hugging Face Goes Dark, These Projects Want to Keep Local AI Alive",
+          "publishedAt": "2026-12-15T23:45:46.000Z",
+          "at": "2026-12-21T05:38:12.398Z"
+        }
+      ]
     },
     "4946631e9dcc4dafebb2d482": {
       "id": "4946631e9dcc4dafebb2d482",
@@ -656143,7 +656165,7 @@
       "projectCreatedAt": "2026-12-14T22:23:08Z",
       "discoveryUrl": "https://github.com/saadkamal/opensky",
       "signal": {
-        "stars": 6559
+        "stars": 6713
       },
       "channels": [
         {
@@ -656173,7 +656195,7 @@
       "projectCreatedAt": "2026-11-21T16:40:39Z",
       "discoveryUrl": "https://github.com/chongyangzhang92-hub/codex-go",
       "signal": {
-        "stars": 141
+        "stars": 148
       },
       "channels": [
         {
@@ -656198,7 +656220,7 @@
       "projectCreatedAt": "2026-12-15T05:01:15Z",
       "discoveryUrl": "https://github.com/Valen-Team/open-skydive",
       "signal": {
-        "stars": 472
+        "stars": 499
       },
       "channels": [
         {
@@ -656298,7 +656320,7 @@
       "projectCreatedAt": "2026-12-15T22:21:09Z",
       "discoveryUrl": "https://github.com/TianyuCodings/NanoSkydive",
       "signal": {
-        "stars": 167
+        "stars": 170
       },
       "channels": [
         {
@@ -656573,7 +656595,7 @@
       "projectCreatedAt": "2026-11-23T04:22:25Z",
       "discoveryUrl": "https://github.com/DougBotAPP/DougBot",
       "signal": {
-        "stars": 98
+        "stars": 100
       },
       "channels": [
         {
@@ -656648,7 +656670,7 @@
       "projectCreatedAt": "2026-12-04T12:06:24Z",
       "discoveryUrl": "https://github.com/zjmdong/studypal",
       "signal": {
-        "stars": 90
+        "stars": 106
       },
       "channels": [
         {
@@ -656698,7 +656720,7 @@
       "projectCreatedAt": "2026-11-29T15:32:52Z",
       "discoveryUrl": "https://github.com/Manina-AI/manina",
       "signal": {
-        "stars": 289
+        "stars": 290
       },
       "channels": [
         {
@@ -662405,7 +662427,7 @@
       "projectCreatedAt": "2026-11-21T06:54:24Z",
       "discoveryUrl": "https://github.com/pibotspace/PiBot",
       "signal": {
-        "stars": 1025
+        "stars": 1026
       },
       "channels": [
         {
@@ -662430,7 +662452,7 @@
       "projectCreatedAt": "2026-12-16T08:59:17Z",
       "discoveryUrl": "https://github.com/huizhi-ai/AI-IAM",
       "signal": {
-        "stars": 861
+        "stars": 890
       },
       "channels": [
         {
@@ -662455,7 +662477,7 @@
       "projectCreatedAt": "2026-12-16T10:20:02Z",
       "discoveryUrl": "https://github.com/DanielOu1208/stardive",
       "signal": {
-        "stars": 570
+        "stars": 582
       },
       "channels": [
         {
@@ -662510,7 +662532,7 @@
       "projectCreatedAt": "2026-12-13T17:46:23Z",
       "discoveryUrl": "https://github.com/zackruce/fxckmcp",
       "signal": {
-        "stars": 81
+        "stars": 82
       },
       "channels": [
         {
@@ -665179,7 +665201,7 @@
       "projectCreatedAt": "2026-12-16T14:46:24Z",
       "discoveryUrl": "https://github.com/xuliang2024/lowb",
       "signal": {
-        "stars": 846
+        "stars": 874
       },
       "channels": [
         {
@@ -665204,7 +665226,7 @@
       "projectCreatedAt": "2026-12-02T15:27:54Z",
       "discoveryUrl": "https://github.com/liusheng22/wxkit",
       "signal": {
-        "stars": 208
+        "stars": 222
       },
       "channels": [
         {
@@ -665229,7 +665251,7 @@
       "projectCreatedAt": "2026-12-15T21:38:45Z",
       "discoveryUrl": "https://github.com/ThinkFlowLab/openSkydive",
       "signal": {
-        "stars": 168
+        "stars": 178
       },
       "channels": [
         {
@@ -665254,7 +665276,7 @@
       "projectCreatedAt": "2026-12-15T07:01:21Z",
       "discoveryUrl": "https://github.com/Abhishek764/opensky",
       "signal": {
-        "stars": 116
+        "stars": 119
       },
       "channels": [
         {
@@ -665359,7 +665381,7 @@
       "projectCreatedAt": "2026-11-30T07:04:37Z",
       "discoveryUrl": "https://github.com/bruceyan1028/discovery-one",
       "signal": {
-        "stars": 110
+        "stars": 111
       },
       "channels": [
         {
@@ -667285,7 +667307,7 @@
       "projectCreatedAt": "2026-12-17T04:27:51Z",
       "discoveryUrl": "https://github.com/web-casa/divemakeup",
       "signal": {
-        "stars": 1173
+        "stars": 1206
       },
       "channels": [
         {
@@ -667335,7 +667357,7 @@
       "projectCreatedAt": "2026-12-15T12:19:47Z",
       "discoveryUrl": "https://github.com/carbongotfound/altitude",
       "signal": {
-        "stars": 78
+        "stars": 79
       },
       "channels": [
         {
@@ -667360,7 +667382,7 @@
       "projectCreatedAt": "2026-12-10T04:08:58Z",
       "discoveryUrl": "https://github.com/lioisme/hermes-router",
       "signal": {
-        "stars": 110
+        "stars": 113
       },
       "channels": [
         {
@@ -672336,7 +672358,7 @@
       "publishedAt": "2026-12-18T05:40:48.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50947421",
       "signal": {
-        "points": 723,
+        "points": 725,
         "comments": 191
       },
       "channels": [
@@ -672468,7 +672490,7 @@
       "projectCreatedAt": "2026-12-17T06:18:27Z",
       "discoveryUrl": "https://github.com/Jingran96/jr-agent",
       "signal": {
-        "stars": 109
+        "stars": 108
       },
       "channels": [
         {
@@ -672493,7 +672515,7 @@
       "projectCreatedAt": "2026-12-12T10:10:23Z",
       "discoveryUrl": "https://github.com/Audrey-cn/agent-dispatch",
       "signal": {
-        "stars": 165
+        "stars": 183
       },
       "channels": [
         {
@@ -674312,7 +674334,7 @@
       "projectCreatedAt": "2026-12-14T13:09:45Z",
       "discoveryUrl": "https://github.com/xiaoguo123456/qc-meteo",
       "signal": {
-        "stars": 190
+        "stars": 203
       },
       "channels": [
         {
@@ -674337,7 +674359,7 @@
       "projectCreatedAt": "2026-12-17T15:25:17Z",
       "discoveryUrl": "https://github.com/AryaBandhu/jiwa",
       "signal": {
-        "stars": 357
+        "stars": 364
       },
       "channels": [
         {
@@ -674362,7 +674384,7 @@
       "projectCreatedAt": "2026-12-16T11:29:10Z",
       "discoveryUrl": "https://github.com/elreco/opendive",
       "signal": {
-        "stars": 93
+        "stars": 98
       },
       "channels": [
         {
@@ -676069,7 +676091,7 @@
       ],
       "status": "candidate",
       "discoveredAt": "2026-12-18T12:43:45.916Z",
-      "updatedAt": "2026-12-20T21:36:00.244Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
       "revisions": [
         {
           "title": "I got a 9.3GB 2-bit model to match a 34GB 4-bit MoE mnodel",
@@ -676110,6 +676132,16 @@
           "title": "A 27B Q2 model (32K context, no-think) GBA decompile inside 12GB VRAM almost",
           "publishedAt": "2026-12-20T01:01:19.000Z",
           "at": "2026-12-20T21:36:00.244Z"
+        },
+        {
+          "title": "I got a 9.3GB 2-bit model to match a 34GB 4-bit MoE mnodel",
+          "publishedAt": "2026-12-18T08:08:09.000Z",
+          "at": "2026-12-21T05:38:17.158Z"
+        },
+        {
+          "title": "A 27B Q2 model (32K context, no-think) GBA decompile inside 12GB VRAM almost",
+          "publishedAt": "2026-12-20T01:01:19.000Z",
+          "at": "2026-12-21T05:38:17.158Z"
         }
       ]
     },
@@ -676149,7 +676181,7 @@
       "projectCreatedAt": "2026-11-27T09:07:23Z",
       "discoveryUrl": "https://github.com/520cxj/dsh-open",
       "signal": {
-        "stars": 74
+        "stars": 75
       },
       "channels": [
         {
@@ -676174,7 +676206,7 @@
       "projectCreatedAt": "2026-12-10T16:34:40Z",
       "discoveryUrl": "https://github.com/chenshaorong0118/apple-hid-agent",
       "signal": {
-        "stars": 65
+        "stars": 66
       },
       "channels": [
         {
@@ -676199,7 +676231,7 @@
       "projectCreatedAt": "2026-12-02T20:50:23Z",
       "discoveryUrl": "https://github.com/ArtificialAnalysis/Tokedex",
       "signal": {
-        "stars": 302
+        "stars": 307
       },
       "channels": [
         {
@@ -676249,7 +676281,7 @@
       "projectCreatedAt": "2026-12-14T13:19:28Z",
       "discoveryUrl": "https://github.com/NHTanvir/awesome-ai-dev-tools",
       "signal": {
-        "stars": 84
+        "stars": 88
       },
       "channels": [
         {
@@ -677224,22 +677256,22 @@
       "feed": "hn-ai",
       "publisher": "Hacker News discovery",
       "evidence": "discovery-only",
-      "publishedAt": "2026-12-20T00:08:53.000Z",
-      "discoveryUrl": "https://news.ycombinator.com/item?id=50971844",
+      "publishedAt": "2026-12-20T14:25:59.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50977259",
       "signal": {
-        "points": 6,
+        "points": 2,
         "comments": 0
       },
       "channels": [
         {
           "id": "hn-ai",
-          "url": "https://news.ycombinator.com/item?id=50971844",
+          "url": "https://news.ycombinator.com/item?id=50977259",
           "evidence": "discovery-only"
         }
       ],
       "status": "candidate",
       "discoveredAt": "2026-12-18T21:58:06.139Z",
-      "updatedAt": "2026-12-20T21:35:55.364Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
       "revisions": [
         {
           "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
@@ -677290,6 +677322,11 @@
           "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
           "publishedAt": "2026-12-20T14:25:59.000Z",
           "at": "2026-12-20T21:35:55.364Z"
+        },
+        {
+          "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+          "publishedAt": "2026-12-20T00:08:53.000Z",
+          "at": "2026-12-21T05:38:12.398Z"
         }
       ]
     },
@@ -678434,7 +678471,7 @@
       "publishedAt": "2026-12-20T21:12:19.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50981783",
       "signal": {
-        "points": 1,
+        "points": 3,
         "comments": 1
       },
       "channels": [
@@ -681334,8 +681371,8 @@
       "publishedAt": "2026-12-18T14:51:24.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50952276",
       "signal": {
-        "points": 235,
-        "comments": 26
+        "points": 394,
+        "comments": 49
       },
       "channels": [
         {
@@ -681435,7 +681472,7 @@
       "projectCreatedAt": "2026-12-03T22:49:52Z",
       "discoveryUrl": "https://github.com/dreamshiftdev/dreamshift",
       "signal": {
-        "stars": 272
+        "stars": 284
       },
       "channels": [
         {
@@ -681465,7 +681502,7 @@
       "projectCreatedAt": "2026-12-16T12:26:35Z",
       "discoveryUrl": "https://github.com/OpenSkyDrive/openskydrive",
       "signal": {
-        "stars": 106
+        "stars": 107
       },
       "channels": [
         {
@@ -682072,31 +682109,36 @@
     "e2d09e4944a31e772977d77e": {
       "id": "e2d09e4944a31e772977d77e",
       "url": "https://www.youtube.com/watch?v=HEcgfYmVHBw",
-      "title": "2026 LLVM Dev Meeting: Thr Future of Compilers in the Age of AI",
+      "title": "The future of compilers in the age of AI – Kristof Beyls [video]",
       "feed": "hn-ai",
       "publisher": "Hacker News discovery",
       "evidence": "discovery-only",
-      "publishedAt": "2026-12-20T08:29:19.000Z",
-      "discoveryUrl": "https://news.ycombinator.com/item?id=50974674",
+      "publishedAt": "2026-12-20T22:31:02.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982598",
       "signal": {
-        "points": 1,
+        "points": 2,
         "comments": 0
       },
       "channels": [
         {
           "id": "hn-ai",
-          "url": "https://news.ycombinator.com/item?id=50974674",
+          "url": "https://news.ycombinator.com/item?id=50982598",
           "evidence": "discovery-only"
         }
       ],
       "status": "candidate",
       "discoveredAt": "2026-12-19T05:09:55.022Z",
-      "updatedAt": "2026-12-20T12:13:44.427Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
       "revisions": [
         {
           "title": "The future of compilers in the age of AI – a personal perspective, Kristof Beyls [video]",
           "publishedAt": "2026-12-18T23:26:25.000Z",
           "at": "2026-12-20T12:13:44.427Z"
+        },
+        {
+          "title": "2026 LLVM Dev Meeting: Thr Future of Compilers in the Age of AI",
+          "publishedAt": "2026-12-20T08:29:19.000Z",
+          "at": "2026-12-21T05:38:12.398Z"
         }
       ]
     },
@@ -682735,7 +682777,7 @@
       "publishedAt": "2026-12-19T03:07:18.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50960937",
       "signal": {
-        "points": 438,
+        "points": 444,
         "comments": 163
       },
       "channels": [
@@ -682810,8 +682852,8 @@
       "publishedAt": "2026-12-18T23:17:24.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50958822",
       "signal": {
-        "points": 579,
-        "comments": 154
+        "points": 581,
+        "comments": 155
       },
       "channels": [
         {
@@ -682847,7 +682889,7 @@
       ],
       "status": "candidate",
       "discoveredAt": "2026-12-19T05:10:00.018Z",
-      "updatedAt": "2026-12-20T21:36:00.244Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
       "revisions": [
         {
           "title": "From better models to faster inference with Etched",
@@ -682908,6 +682950,16 @@
           "title": "From better models to faster inference with Etched",
           "publishedAt": "2026-12-19T16:39:08.000Z",
           "at": "2026-12-20T21:36:00.244Z"
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "publishedAt": "2026-12-18T22:33:48.000Z",
+          "at": "2026-12-21T05:38:17.158Z"
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "publishedAt": "2026-12-19T16:39:08.000Z",
+          "at": "2026-12-21T05:38:17.158Z"
         }
       ]
     },
@@ -682947,7 +682999,7 @@
       "projectCreatedAt": "2026-12-16T10:16:42Z",
       "discoveryUrl": "https://github.com/notef-neighbor/musedive-iphone",
       "signal": {
-        "stars": 146
+        "stars": 147
       },
       "channels": [
         {
@@ -682972,7 +683024,7 @@
       "projectCreatedAt": "2026-12-16T11:55:21Z",
       "discoveryUrl": "https://github.com/Souravdey777/notchling",
       "signal": {
-        "stars": 167
+        "stars": 194
       },
       "channels": [
         {
@@ -683022,7 +683074,7 @@
       "projectCreatedAt": "2026-12-14T08:01:51Z",
       "discoveryUrl": "https://github.com/DaxingVFX/UE-VFX-Skill",
       "signal": {
-        "stars": 63
+        "stars": 65
       },
       "channels": [
         {
@@ -683047,7 +683099,7 @@
       "projectCreatedAt": "2026-11-26T15:25:24Z",
       "discoveryUrl": "https://github.com/Mechres/ocak",
       "signal": {
-        "stars": 113
+        "stars": 114
       },
       "channels": [
         {
@@ -683787,7 +683839,7 @@
       "publishedAt": "2026-12-19T10:12:16.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50963568",
       "signal": {
-        "points": 4,
+        "points": 5,
         "comments": 0
       },
       "channels": [
@@ -683799,7 +683851,7 @@
       ],
       "status": "candidate",
       "discoveredAt": "2026-12-19T12:03:14.930Z",
-      "updatedAt": "2026-12-20T21:35:57.836Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
       "revisions": [
         {
           "title": "Nvidia NOCA: Open-source sandboxed computer-use agent",
@@ -683820,6 +683872,21 @@
           "title": "Nvidia Open Computer Agent",
           "publishedAt": "2026-12-20T15:06:37.000Z",
           "at": "2026-12-20T21:35:57.836Z"
+        },
+        {
+          "title": "Nvidia NOCA: Open-source sandboxed computer-use agent",
+          "publishedAt": "2026-12-19T10:12:16.000Z",
+          "at": "2026-12-21T05:38:14.799Z"
+        },
+        {
+          "title": "Nvidia Open Computer Agent (NOCA)",
+          "publishedAt": "2026-12-21T05:32:57.000Z",
+          "at": "2026-12-21T05:38:14.799Z"
+        },
+        {
+          "title": "Nvidia Open Computer Agent",
+          "publishedAt": "2026-12-20T15:06:37.000Z",
+          "at": "2026-12-21T05:38:14.799Z"
         }
       ]
     },
@@ -684059,7 +684126,7 @@
       "projectCreatedAt": "2026-12-18T05:05:48Z",
       "discoveryUrl": "https://github.com/Newzil-git/3DWorldBuilding.skill",
       "signal": {
-        "stars": 87
+        "stars": 91
       },
       "channels": [
         {
@@ -685429,7 +685496,7 @@
       "publishedAt": "2026-12-19T12:36:07.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50964416",
       "signal": {
-        "points": 27,
+        "points": 28,
         "comments": 8
       },
       "channels": [
@@ -685580,7 +685647,7 @@
       "discoveryUrl": "https://news.ycombinator.com/item?id=50964597",
       "signal": {
         "points": 2,
-        "comments": 2
+        "comments": 1
       },
       "channels": [
         {
@@ -685705,7 +685772,7 @@
       "projectCreatedAt": "2026-12-17T12:00:00Z",
       "discoveryUrl": "https://github.com/DsokeyyV/web-vuln-skills",
       "signal": {
-        "stars": 74
+        "stars": 76
       },
       "channels": [
         {
@@ -685730,7 +685797,7 @@
       "projectCreatedAt": "2026-12-12T19:01:30Z",
       "discoveryUrl": "https://github.com/zach0028/oxil",
       "signal": {
-        "stars": 134
+        "stars": 144
       },
       "channels": [
         {
@@ -686476,8 +686543,8 @@
       "publishedAt": "2026-12-20T11:57:53.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50975925",
       "signal": {
-        "points": 18,
-        "comments": 7
+        "points": 20,
+        "comments": 8
       },
       "channels": [
         {
@@ -687049,7 +687116,7 @@
       "discoveryUrl": "https://news.ycombinator.com/item?id=50969095",
       "signal": {
         "points": 1,
-        "comments": 0
+        "comments": 2
       },
       "channels": [
         {
@@ -687711,27 +687778,33 @@
     "742f325b79cc69674efcf897": {
       "id": "742f325b79cc69674efcf897",
       "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "title": "Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded",
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Likely AI-Coded",
       "feed": "hn-ai",
       "publisher": "Hacker News discovery",
       "evidence": "discovery-only",
-      "publishedAt": "2026-12-20T00:25:05.000Z",
-      "discoveryUrl": "https://news.ycombinator.com/item?id=50971964",
+      "publishedAt": "2026-12-21T04:44:02.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985799",
       "signal": {
-        "points": 6,
-        "comments": 12
+        "points": 2,
+        "comments": 0
       },
       "channels": [
         {
           "id": "hn-ai",
-          "url": "https://news.ycombinator.com/item?id=50971964",
+          "url": "https://news.ycombinator.com/item?id=50985799",
           "evidence": "discovery-only"
         }
       ],
       "status": "candidate",
       "discoveredAt": "2026-12-20T04:58:03.514Z",
-      "updatedAt": "2026-12-20T04:58:03.514Z",
-      "revisions": []
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": [
+        {
+          "title": "Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded",
+          "publishedAt": "2026-12-20T00:25:05.000Z",
+          "at": "2026-12-21T05:38:12.398Z"
+        }
+      ]
     },
     "c3635c33a050199847fc1a76": {
       "id": "c3635c33a050199847fc1a76",
@@ -688458,7 +688531,7 @@
       "publishedAt": "2026-12-19T22:27:57.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50970919",
       "signal": {
-        "points": 92,
+        "points": 95,
         "comments": 23
       },
       "channels": [
@@ -688533,8 +688606,8 @@
       "publishedAt": "2026-12-20T02:44:21.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50972876",
       "signal": {
-        "points": 467,
-        "comments": 223
+        "points": 469,
+        "comments": 229
       },
       "channels": [
         {
@@ -688709,7 +688782,7 @@
       "projectCreatedAt": "2026-12-15T12:15:47Z",
       "discoveryUrl": "https://github.com/morel-ai-lab/morel-flash",
       "signal": {
-        "stars": 110
+        "stars": 117
       },
       "channels": [
         {
@@ -688918,8 +688991,8 @@
       "publishedAt": "2026-12-20T11:11:20.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50975620",
       "signal": {
-        "points": 1,
-        "comments": 1
+        "points": 2,
+        "comments": 2
       },
       "channels": [
         {
@@ -689593,8 +689666,8 @@
       "publishedAt": "2026-12-20T07:53:51.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50974475",
       "signal": {
-        "points": 8,
-        "comments": 9
+        "points": 10,
+        "comments": 10
       },
       "channels": [
         {
@@ -689693,8 +689766,8 @@
       "publishedAt": "2026-12-20T09:50:06.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50975131",
       "signal": {
-        "points": 374,
-        "comments": 165
+        "points": 452,
+        "comments": 195
       },
       "channels": [
         {
@@ -689769,11 +689842,16 @@
       "projectCreatedAt": "2026-12-02T12:41:49Z",
       "discoveryUrl": "https://github.com/seeyaSisyphus/cyberslots",
       "signal": {
-        "stars": 86
+        "stars": 99
       },
       "channels": [
         {
           "id": "github-new-agents",
+          "url": "https://github.com/seeyaSisyphus/cyberslots",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "github-new-llm",
           "url": "https://github.com/seeyaSisyphus/cyberslots",
           "evidence": "discovery-only"
         }
@@ -689794,7 +689872,7 @@
       "projectCreatedAt": "2026-12-19T21:14:14Z",
       "discoveryUrl": "https://github.com/Sudhendra/pretrain-index",
       "signal": {
-        "stars": 673
+        "stars": 1164
       },
       "channels": [
         {
@@ -689998,7 +690076,7 @@
       "publishedAt": "2026-12-20T16:43:27.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50978652",
       "signal": {
-        "points": 2,
+        "points": 5,
         "comments": 0
       },
       "channels": [
@@ -690533,8 +690611,8 @@
       "publishedAt": "2026-12-20T14:12:38.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50977135",
       "signal": {
-        "points": 132,
-        "comments": 263
+        "points": 169,
+        "comments": 368
       },
       "channels": [
         {
@@ -690874,8 +690952,8 @@
       "publishedAt": "2026-12-20T16:06:19.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50978303",
       "signal": {
-        "points": 10,
-        "comments": 15
+        "points": 12,
+        "comments": 16
       },
       "channels": [
         {
@@ -690899,7 +690977,7 @@
       "publishedAt": "2026-12-20T14:10:18.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50977111",
       "signal": {
-        "points": 6,
+        "points": 8,
         "comments": 1
       },
       "channels": [
@@ -691055,7 +691133,7 @@
       "discoveryUrl": "https://news.ycombinator.com/item?id=50978937",
       "signal": {
         "points": 3,
-        "comments": 3
+        "comments": 4
       },
       "channels": [
         {
@@ -691104,7 +691182,7 @@
       "publishedAt": "2026-12-20T16:28:29.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50978504",
       "signal": {
-        "points": 3,
+        "points": 4,
         "comments": 0
       },
       "channels": [
@@ -691129,7 +691207,7 @@
       "publishedAt": "2026-12-20T16:08:27.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50978326",
       "signal": {
-        "points": 11,
+        "points": 12,
         "comments": 10
       },
       "channels": [
@@ -691255,7 +691333,7 @@
       "projectCreatedAt": "2026-12-04T11:34:08Z",
       "discoveryUrl": "https://github.com/Link2theWorld/Myntra",
       "signal": {
-        "stars": 85
+        "stars": 102
       },
       "channels": [
         {
@@ -691280,7 +691358,7 @@
       "projectCreatedAt": "2026-12-14T20:03:02Z",
       "discoveryUrl": "https://github.com/getcheap-dev/get-cheap-claude",
       "signal": {
-        "stars": 334
+        "stars": 592
       },
       "channels": [
         {
@@ -691305,7 +691383,7 @@
       "projectCreatedAt": "2026-12-14T20:02:52Z",
       "discoveryUrl": "https://github.com/getcheap-dev/get-cheap-ai",
       "signal": {
-        "stars": 332
+        "stars": 592
       },
       "channels": [
         {
@@ -691330,7 +691408,7 @@
       "projectCreatedAt": "2026-12-14T20:02:57Z",
       "discoveryUrl": "https://github.com/getcheap-dev/get-cheap-gpt",
       "signal": {
-        "stars": 319
+        "stars": 573
       },
       "channels": [
         {
@@ -691354,8 +691432,8 @@
       "publishedAt": "2026-12-20T21:34:04.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50982027",
       "signal": {
-        "points": 1,
-        "comments": 0
+        "points": 5,
+        "comments": 4
       },
       "channels": [
         {
@@ -691379,8 +691457,8 @@
       "publishedAt": "2026-12-20T21:28:40.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50981977",
       "signal": {
-        "points": 1,
-        "comments": 0
+        "points": 4,
+        "comments": 2
       },
       "channels": [
         {
@@ -691435,7 +691513,7 @@
       "discoveryUrl": "https://news.ycombinator.com/item?id=50981684",
       "signal": {
         "points": 1,
-        "comments": 0
+        "comments": 1
       },
       "channels": [
         {
@@ -691459,8 +691537,8 @@
       "publishedAt": "2026-12-20T20:59:09.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50981622",
       "signal": {
-        "points": 2,
-        "comments": 0
+        "points": 20,
+        "comments": 14
       },
       "channels": [
         {
@@ -691534,8 +691612,8 @@
       "publishedAt": "2026-12-20T20:13:41.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50981120",
       "signal": {
-        "points": 6,
-        "comments": 5
+        "points": 9,
+        "comments": 6
       },
       "channels": [
         {
@@ -691639,7 +691717,7 @@
       "publishedAt": "2026-12-20T19:55:02.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50980895",
       "signal": {
-        "points": 2,
+        "points": 3,
         "comments": 1
       },
       "channels": [
@@ -691714,7 +691792,7 @@
       "publishedAt": "2026-12-20T19:41:08.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50980764",
       "signal": {
-        "points": 9,
+        "points": 12,
         "comments": 4
       },
       "channels": [
@@ -691764,7 +691842,7 @@
       "publishedAt": "2026-12-20T19:30:58.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50980645",
       "signal": {
-        "points": 5,
+        "points": 6,
         "comments": 5
       },
       "channels": [
@@ -691794,7 +691872,7 @@
       "publishedAt": "2026-12-20T19:16:22.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50980492",
       "signal": {
-        "points": 4,
+        "points": 6,
         "comments": 1
       },
       "channels": [
@@ -691894,8 +691972,8 @@
       "publishedAt": "2026-12-20T18:22:56.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50979897",
       "signal": {
-        "points": 184,
-        "comments": 41
+        "points": 276,
+        "comments": 58
       },
       "channels": [
         {
@@ -691919,7 +691997,7 @@
       "publishedAt": "2026-12-20T18:11:08.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50979748",
       "signal": {
-        "points": 2,
+        "points": 5,
         "comments": 2
       },
       "channels": [
@@ -692019,7 +692097,7 @@
       "publishedAt": "2026-12-20T21:35:11.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50982040",
       "signal": {
-        "points": 1,
+        "points": 2,
         "comments": 0
       },
       "channels": [
@@ -692174,7 +692252,7 @@
       "publishedAt": "2026-12-20T18:56:22.000Z",
       "discoveryUrl": "https://news.ycombinator.com/item?id=50980287",
       "signal": {
-        "points": 2,
+        "points": 3,
         "comments": 0
       },
       "channels": [
@@ -692287,6 +692365,2361 @@
       "status": "candidate",
       "discoveredAt": "2026-12-20T21:36:00.244Z",
       "updatedAt": "2026-12-20T21:36:00.244Z",
+      "revisions": []
+    },
+    "3500ce389c47feee8fb2a758": {
+      "id": "3500ce389c47feee8fb2a758",
+      "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
+      "title": "China's AI industry is in a dark mood",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T05:23:03.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50986111",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50986111",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "c8c584b5685642dff941b74f": {
+      "id": "c8c584b5685642dff941b74f",
+      "url": "https://github.com/isaacus-dev/pristine-sdk",
+      "title": "Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T05:18:17.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50986078",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50986078",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "84b3373dca9fb64f448d7582": {
+      "id": "84b3373dca9fb64f448d7582",
+      "url": "https://www.youtube.com/watch?v=VCc0MMd1SWw",
+      "title": "The Scam of AI \"Demand\" [video]",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T05:05:39.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985969",
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985969",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "610d75433caec63e3db6a07f": {
+      "id": "610d75433caec63e3db6a07f",
+      "url": "https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0",
+      "title": "Show HN: Run any FFmpeg operation in WASM / the browser, now on FFmpeg 9",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T04:57:48.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985910",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985910",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50985910",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "3ed5d039acadf156b97e3129": {
+      "id": "3ed5d039acadf156b97e3129",
+      "url": "https://www.everydev.ai/p/blog-what-are-you-renting-when-you-pay-for-claude",
+      "title": "What are you renting when you pay for Claude?",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T04:54:06.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985883",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985883",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "b952af2a23c72ae58c7aa83c": {
+      "id": "b952af2a23c72ae58c7aa83c",
+      "url": "https://www.youtube.com/watch?v=e-qqA7CR_9g",
+      "title": "AI can double your lifespan (terms and conditions apply) [video]",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T04:51:06.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985850",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985850",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "ac5f56d35761bf02fe292c99": {
+      "id": "ac5f56d35761bf02fe292c99",
+      "url": "https://www.napster.com/",
+      "title": "Napster – Visible AI Agents with Voice, Video and Memory",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T04:46:38.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985821",
+      "signal": {
+        "points": 4,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50985821",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985821",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "277e8f1ba7bb5967b5812dc1": {
+      "id": "277e8f1ba7bb5967b5812dc1",
+      "url": "https://codinginparadise.org/humanistic-ai",
+      "title": "Humanistic AI: A manifesto for engineering in the age of the singularity",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T04:45:25.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985812",
+      "signal": {
+        "points": 1,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985812",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "d7517fe3fe97185668e6165a": {
+      "id": "d7517fe3fe97185668e6165a",
+      "url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
+      "title": "Timothee Chalamet is a shill for big AI",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T04:26:23.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985637",
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985637",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "fd8fcaeb1d168edbf2a10c4e": {
+      "id": "fd8fcaeb1d168edbf2a10c4e",
+      "url": "https://potestia.ai/en/blog/what-it-means-to-check-a-theorem-with-lean/",
+      "title": "What it means to check a theorem with Lean",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T04:25:53.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985632",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985632",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "9f1b661c3f43879b4cc8084f": {
+      "id": "9f1b661c3f43879b4cc8084f",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "title": "AI and the Infinite Beach of Mathematics",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T04:22:26.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985609",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985609",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "b86466c53d71d5e1a49c25b4": {
+      "id": "b86466c53d71d5e1a49c25b4",
+      "url": "https://github.com/sigmashakeinc/sigmashake",
+      "title": "Show HN: Open-source guardrails for AI coding agents",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T03:50:33.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985318",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50985318",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985318",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "8f57cf5f5c75692c65d62cf0": {
+      "id": "8f57cf5f5c75692c65d62cf0",
+      "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T03:37:25.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985192",
+      "signal": {
+        "points": 8,
+        "comments": 2
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50985192",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985192",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "217dd44489c3a369ca1866fa": {
+      "id": "217dd44489c3a369ca1866fa",
+      "url": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
+      "title": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T03:25:42.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985077",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50985077",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50985077",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "8e25637536d8c173bbef8655": {
+      "id": "8e25637536d8c173bbef8655",
+      "url": "https://airiskrepo.com/",
+      "title": "Show HN: AI Risk Repository – Mapping AI cyber risks to controls and frameworks",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T02:59:12.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984819",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984819",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "fa5f4abd78e1c8bd9acab574": {
+      "id": "fa5f4abd78e1c8bd9acab574",
+      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "title": "Cut Off from Nvidia, China's A.I. Companies Fear Becoming 'Cannon Fodder'",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T02:52:37.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984748",
+      "signal": {
+        "points": 2,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984748",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "4dde0bf0e114ef9432f72c1b": {
+      "id": "4dde0bf0e114ef9432f72c1b",
+      "url": "https://www.youtube.com/watch?v=E33YR0qhgBQ",
+      "title": "AI Application Job Agent [video]",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T02:42:26.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984630",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50984630",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984630",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "29bc275a462cccb75687a2c8": {
+      "id": "29bc275a462cccb75687a2c8",
+      "url": "https://github.com/junobustos/pesto",
+      "title": "Pesto: Self-hosted human memory for AI agents",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T02:29:13.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984505",
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50984505",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984505",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "cfeb6f750e7726f5fdb48ba7": {
+      "id": "cfeb6f750e7726f5fdb48ba7",
+      "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee",
+      "title": "Only one-third of English schools have meaningful AI policies",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T02:28:40.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984498",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984498",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "608a0cd8f59d2db148cb3f41": {
+      "id": "608a0cd8f59d2db148cb3f41",
+      "url": "https://chessicahq.com/stories/trying-to-protect-your-ip-in-the-age-of-ai",
+      "title": "Trying to Protect Your IP in the Age of AI",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T02:14:46.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984364",
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984364",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "27d2a3807d4f89254ec0d817": {
+      "id": "27d2a3807d4f89254ec0d817",
+      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+      "title": "He Built an AI Tool to Fix Networks. Hackers Turned It into a Weapon",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T02:13:55.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984358",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984358",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "ef9ef9eb50b7e33ded87c26b": {
+      "id": "ef9ef9eb50b7e33ded87c26b",
+      "url": "https://sillybench.com/",
+      "title": "Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T02:00:54.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984258",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984258",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50984258",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "afb2377f7f434d43d4fcadbd": {
+      "id": "afb2377f7f434d43d4fcadbd",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T01:58:31.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984235",
+      "signal": {
+        "points": 146,
+        "comments": 68
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50984235",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984235",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "c19ae9578b6c31cea3f8e2b0": {
+      "id": "c19ae9578b6c31cea3f8e2b0",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T01:55:11.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984205",
+      "signal": {
+        "points": 14,
+        "comments": 5
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50984205",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984205",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "b766dab568d8706482481732": {
+      "id": "b766dab568d8706482481732",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T01:45:19.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984133",
+      "signal": {
+        "points": 128,
+        "comments": 72
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50984133",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984133",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "69ed8f9aba704a1408371611": {
+      "id": "69ed8f9aba704a1408371611",
+      "url": "https://news.ycombinator.com/item?id=50984099",
+      "title": "I though AI could build anything and I was happy to be wrong",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T01:39:26.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984099",
+      "signal": {
+        "points": 4,
+        "comments": 4
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984099",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50984099",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "8fd4b569ac73ea862ec1bffe": {
+      "id": "8fd4b569ac73ea862ec1bffe",
+      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+      "title": "Epic Games set to ban AI training on its products in ironic twist",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T01:31:50.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984054",
+      "signal": {
+        "points": 10,
+        "comments": 4
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984054",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "cc6ba3c13bfe226c647779b7": {
+      "id": "cc6ba3c13bfe226c647779b7",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984048",
+      "signal": {
+        "points": 297,
+        "comments": 58
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984048",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50984048",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "ecd0b5b1e7ea827b845258d0": {
+      "id": "ecd0b5b1e7ea827b845258d0",
+      "url": "https://apple-aiml-research.github.io/ml-flint/",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T01:28:05.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984025",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50984025",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "8e58591fd6a9e5b5cffc846a": {
+      "id": "8e58591fd6a9e5b5cffc846a",
+      "url": "https://muse.jhu.edu/verify?url=%2Fpub%2F1%2Farticle%2F1010131&r=9677715",
+      "title": "The Ideological Totalism of AI Eschatology",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T01:14:08.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983922",
+      "signal": {
+        "points": 2,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50983922",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "a516d2e0133df53a93defdf2": {
+      "id": "a516d2e0133df53a93defdf2",
+      "url": "https://truthful.ai/papers/poisonless-poisoning/",
+      "title": "Inducing Backdoors via Inconspicuous Edits to Clean Data",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T01:08:16.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983881",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50983881",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "893a31f4a2c09c330e206075": {
+      "id": "893a31f4a2c09c330e206075",
+      "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn",
+      "title": "Make your website AI-crawler ready with Cloud CDN",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T00:53:24.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983766",
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50983766",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "439d8069a303cc115d8fa96b": {
+      "id": "439d8069a303cc115d8fa96b",
+      "url": "https://news.ycombinator.com/item?id=50983673",
+      "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T00:43:00.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983673",
+      "signal": {
+        "points": 5,
+        "comments": 4
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50983673",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50983673",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "79d306b5c915147a468e0f90": {
+      "id": "79d306b5c915147a468e0f90",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T00:41:17.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983657",
+      "signal": {
+        "points": 403,
+        "comments": 127
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50983657",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "0de1017c09b7caf76160a13d": {
+      "id": "0de1017c09b7caf76160a13d",
+      "url": "https://evidenceroom.scoutrooms.com/",
+      "title": "Evidence Room, a shared lab where AI agents must prove their findings",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T00:19:29.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983438",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50983438",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50983438",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "d34290754206a1801ff5b6a3": {
+      "id": "d34290754206a1801ff5b6a3",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T00:06:00.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983310",
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50983310",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50983310",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50983310",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "cf68469adf6b14997dd65b53": {
+      "id": "cf68469adf6b14997dd65b53",
+      "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
+      "title": "Reducing Insider Risk at Frontier AI Labs",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:50:25.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983201",
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50983201",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "3293a9e89fc9d527d8570a23": {
+      "id": "3293a9e89fc9d527d8570a23",
+      "url": "https://github.com/jimratliff/linkler",
+      "title": "Show HN: Linkler, macOS browser-agnostic bookmark manager",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:40:38.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983146",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50983146",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "1435aec369ac66cf04d4abab": {
+      "id": "1435aec369ac66cf04d4abab",
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "title": "Lex F.: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming [video]",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:28:24.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983062",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50983062",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50983062",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "b352073183231102ed5d973d": {
+      "id": "b352073183231102ed5d973d",
+      "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+      "title": "Using AI agents to test a bank's security",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:12:52.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982962",
+      "signal": {
+        "points": 4,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982962",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982962",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "2f579436b5d1e9773b39d11d": {
+      "id": "2f579436b5d1e9773b39d11d",
+      "url": "https://www.youtube.com/watch?v=es0ezExKniE",
+      "title": "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:11:16.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982945",
+      "signal": {
+        "points": 6,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982945",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "2d2b584d545db760a115f9a2": {
+      "id": "2d2b584d545db760a115f9a2",
+      "url": "https://github.com/simoneamico-ux-dev/allowance",
+      "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:09:01.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982926",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982926",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982926",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982926",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "2c3680d3f44b3620f85ab37a": {
+      "id": "2c3680d3f44b3620f85ab37a",
+      "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
+      "title": "He studied AI's inner mind at Google – wants the world to know what he's seeing",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:00:27.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982851",
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982851",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "a0334b76d31fe6a748711e3f": {
+      "id": "a0334b76d31fe6a748711e3f",
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "title": "FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:52:35.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982781",
+      "signal": {
+        "points": 20,
+        "comments": 17
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982781",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "02a03969ad6c725a83bdcac9": {
+      "id": "02a03969ad6c725a83bdcac9",
+      "url": "https://banyek.net/language/en/universal-paperclips-2/",
+      "title": "Unversal Paperclips – Simulation of an AI Played by an AI",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:46:15.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982729",
+      "signal": {
+        "points": 1,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982729",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "6e11350f235441431909d6d9": {
+      "id": "6e11350f235441431909d6d9",
+      "url": "https://paper-birch-house.mrhazard.workers.dev/minecraft-ai/",
+      "title": "Taking the joy out of Minecraft with AI",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:45:14.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982714",
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982714",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "c199846214b8da291b28478a": {
+      "id": "c199846214b8da291b28478a",
+      "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+      "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:35:00.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982629",
+      "signal": {
+        "points": 25,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982629",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "e35275e26783328f24042a01": {
+      "id": "e35275e26783328f24042a01",
+      "url": "https://github.com/tchekov/bonsai-mac",
+      "title": "Show HN: Bonsai-Mac – local coding agent on 16+GB Macs for long running tasks",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:30:27.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982591",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982591",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982591",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982591",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "4ceab277a4eb217651e5c907": {
+      "id": "4ceab277a4eb217651e5c907",
+      "url": "https://estatedrawer.com/blog/estatebench/",
+      "title": "Why Ten Frontier AI Models Missed a $90 Fastmail Receipt",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:26:48.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982543",
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982543",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982543",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "2b62e7506afbe9506c726377": {
+      "id": "2b62e7506afbe9506c726377",
+      "url": "https://dylanlangston.github.io/opds-browser/",
+      "title": "Show HN: Building a custom OPDS browser for an ESP32 e-reader in a day with AI",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:14:35.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982435",
+      "signal": {
+        "points": 2,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982435",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "da1ab3a1ba3245efc957754f": {
+      "id": "da1ab3a1ba3245efc957754f",
+      "url": "https://www.nof1.ai/research/distant-memories",
+      "title": "Distant Memories",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:12:14.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982405",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982405",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "47f2acd951b42e6dbb6b3e7f": {
+      "id": "47f2acd951b42e6dbb6b3e7f",
+      "url": "https://atoosatopia.substack.com/p/how-to-survive-the-ai-epistemic-storm",
+      "title": "How to survive the AI epistemic storm: Part I",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:08:51.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982373",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982373",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "e6f651982fe1d858ff86eb8f": {
+      "id": "e6f651982fe1d858ff86eb8f",
+      "url": "https://news.ycombinator.com/item?id=50982371",
+      "title": "Let the Agent Work",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:08:44.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982371",
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982371",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982371",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982371",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "8581291c60b6bb2032210a16": {
+      "id": "8581291c60b6bb2032210a16",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "title": "Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:07:49.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982354",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982354",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982354",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "2fc3f38528fb9c952d04cccb": {
+      "id": "2fc3f38528fb9c952d04cccb",
+      "url": "https://steadywrk.app/agent-accountability-index",
+      "title": "Eight questions every board should ask before an AI agent goes live",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:58:26.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982265",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982265",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982265",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "2d4df3af170c269c4db9c246": {
+      "id": "2d4df3af170c269c4db9c246",
+      "url": "https://compunity.ai/en/solutions/meeting-notes/",
+      "title": "Show HN: Transcribe Meetings with Local AI",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:48:55.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982187",
+      "signal": {
+        "points": 1,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982187",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "91d7cbb8bf92aebec3dd2488": {
+      "id": "91d7cbb8bf92aebec3dd2488",
+      "url": "https://isitaifriendly.com/",
+      "title": "Is it AI friendly? A free check of how AI assistants read your site",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:48:03.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982178",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982178",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "88b05ebf65e460b0455bb61c": {
+      "id": "88b05ebf65e460b0455bb61c",
+      "url": "https://s1artie.github.io/barry/",
+      "title": "Show HN: Barry – A new open-source barcode decoding library",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:45:00.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982148",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982148",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982148",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "d6d6cc2382f96bee9acfbccb": {
+      "id": "d6d6cc2382f96bee9acfbccb",
+      "url": "https://www.rattleproof.ai/",
+      "title": "RattleProof: Benchmarking Anthropic's Rattle and proving a policy gate",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:41:18.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982108",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982108",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "16bca24e485b89feea96a704": {
+      "id": "16bca24e485b89feea96a704",
+      "url": "https://countercraft.substack.com/p/ai-scandals-have-publishing-in-its",
+      "title": "AI Scandals Have Publishing in Its Sports Doping Era",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:40:29.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982097",
+      "signal": {
+        "points": 6,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982097",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "d651501073c0b98c9ffeae66": {
+      "id": "d651501073c0b98c9ffeae66",
+      "url": "https://www.youtube.com/watch?v=NEU1LLmMOqw",
+      "title": "What AI Training Will Look Like in 2027 – Jeremy Howard",
+      "feed": "hn-ai",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:37:06.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982061",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-ai",
+          "url": "https://news.ycombinator.com/item?id=50982061",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:12.398Z",
+      "updatedAt": "2026-12-21T05:38:12.398Z",
+      "revisions": []
+    },
+    "4f6d704ff88d80474873d9c4": {
+      "id": "4f6d704ff88d80474873d9c4",
+      "url": "https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99",
+      "title": "Show HN: Everyone's building agents. I built a daily sanity checkbox",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T04:52:08.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985858",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50985858",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "c7705fb4ece042b3e30f2b82": {
+      "id": "c7705fb4ece042b3e30f2b82",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "title": "Shot-scraper video: Helping coding agents record videos of their work",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T04:23:24.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985615",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50985615",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "03627392f7accc237c1f09f8": {
+      "id": "03627392f7accc237c1f09f8",
+      "url": "https://arxiv.org/abs/2610.22344",
+      "title": "MLExpert: Towards a Generalist Agentic Model for Autonomous ML Engineering",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T03:54:16.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985351",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50985351",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50985351",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "b387314fee1592b960c08651": {
+      "id": "b387314fee1592b960c08651",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T01:59:29.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50984249",
+      "signal": {
+        "points": 12,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50984249",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "a878fb20b3cd52f3d9e3eff3": {
+      "id": "a878fb20b3cd52f3d9e3eff3",
+      "url": "https://github.com/smokeeaasd/cnpj-skill",
+      "title": "Show HN: Agent Skill for Brazil's Alphanumeric CNPJ",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T00:26:06.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983511",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50983511",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "38a1e32fbedbed4ec81d6cd7": {
+      "id": "38a1e32fbedbed4ec81d6cd7",
+      "url": "https://github.com/localixai/localix-cli",
+      "title": "I built llx to be the fastest, most efficient coding agent on the market",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:20:54.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982492",
+      "signal": {
+        "points": 1,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982492",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "a9facc7a4b6f37379bd4f818": {
+      "id": "a9facc7a4b6f37379bd4f818",
+      "url": "https://github.com/dacotacole/harnessmem",
+      "title": "Harnessmem – One memory shared by Claude Code, Codex and other agents",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:13:05.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982415",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982415",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "a4b033070e25bd2ee2761729": {
+      "id": "a4b033070e25bd2ee2761729",
+      "url": "https://news.ycombinator.com/item?id=50982395",
+      "title": "Memoria – An agent-native second brain, stored in Git",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:11:14.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982395",
+      "signal": {
+        "points": 1,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982395",
+          "evidence": "discovery-only"
+        },
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982395",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "a0b40aca675d9c8a9d21e817": {
+      "id": "a0b40aca675d9c8a9d21e817",
+      "url": "https://mktwsk.com/billet/",
+      "title": "Show HN: Billet – Task board for coding agents",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:07:07.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982348",
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982348",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "a79c15ce221e8121e7c68ad5": {
+      "id": "a79c15ce221e8121e7c68ad5",
+      "url": "https://agent-traces.freeinference.org/",
+      "title": "FreeInference Agentic Dataset",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:53:27.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982221",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982221",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "cce22312dba956026ea98d11": {
+      "id": "cce22312dba956026ea98d11",
+      "url": "https://github.com/mysticriverx/maracas",
+      "title": "I stopped reviewing agent code; a proof and diff is all you need",
+      "feed": "hn-agent",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:46:47.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982160",
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-agent",
+          "url": "https://news.ycombinator.com/item?id=50982160",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:14.799Z",
+      "updatedAt": "2026-12-21T05:38:14.799Z",
+      "revisions": []
+    },
+    "14d1898f5199871f92784f82": {
+      "id": "14d1898f5199871f92784f82",
+      "url": "https://www.thrtysxty.com/experiments/muse-glimmer-15-rtx-3060-wall/",
+      "title": "Fitting a 30B Dense Model at 256K Context on a 12 GB RTX 3060",
+      "feed": "hn-model",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-21T05:02:08.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50985946",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50985946",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:17.158Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
+      "revisions": []
+    },
+    "d571be1ed98a2008c56ecec0": {
+      "id": "d571be1ed98a2008c56ecec0",
+      "url": "https://bucket.colo.to/mcc.pdf",
+      "title": "From Modern Alchemy to a New Renaissance – MCC (1986) [pdf]",
+      "feed": "hn-model",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:48:41.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983190",
+      "signal": {
+        "points": 1,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50983190",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:17.158Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
+      "revisions": []
+    },
+    "c658b2a64f27cc4bbdee02ca": {
+      "id": "c658b2a64f27cc4bbdee02ca",
+      "url": "https://peoplemakethings.com/diarize",
+      "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
+      "feed": "hn-model",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:28:01.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50983059",
+      "signal": {
+        "points": 22,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50983059",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:17.158Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
+      "revisions": []
+    },
+    "b8ebd058e81f1a2dd398a90d": {
+      "id": "b8ebd058e81f1a2dd398a90d",
+      "url": "https://github.com/jpoehnelt/isitsafeguarded",
+      "title": "Show HN: Scan Your Website to Declaude",
+      "feed": "hn-model",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:07:32.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982911",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982911",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:17.158Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
+      "revisions": []
+    },
+    "13bf1cf846f5b04ccb1f55b9": {
+      "id": "13bf1cf846f5b04ccb1f55b9",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "title": "Unexpected goal drift during use of an internal model",
+      "feed": "hn-model",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T23:00:07.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982847",
+      "signal": {
+        "points": 182,
+        "comments": 149
+      },
+      "channels": [
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982847",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:17.158Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
+      "revisions": []
+    },
+    "e8ff837a6fac85bdf92c8f26": {
+      "id": "e8ff837a6fac85bdf92c8f26",
+      "url": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715",
+      "title": "India's Motel 6 owner Oyo goes public on third attempt",
+      "feed": "hn-model",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:49:47.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982761",
+      "signal": {
+        "points": 1,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982761",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:17.158Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
+      "revisions": []
+    },
+    "1631a26a95484e02dd025d85": {
+      "id": "1631a26a95484e02dd025d85",
+      "url": "https://github.com/anthropics/rattle/issues/1445",
+      "title": "Show HN: Request for GPU Support in Ant Rattle",
+      "feed": "hn-model",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T22:21:44.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982500",
+      "signal": {
+        "points": 2,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982500",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:17.158Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
+      "revisions": []
+    },
+    "da0d613b91a60770e71308a4": {
+      "id": "da0d613b91a60770e71308a4",
+      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+      "title": "We Investigated Modern Slavery for 4 Years. It's Worse Than Ever [video]",
+      "feed": "hn-model",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:57:23.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982251",
+      "signal": {
+        "points": 4,
+        "comments": 1
+      },
+      "channels": [
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982251",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:17.158Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
+      "revisions": []
+    },
+    "c8985d38352cf6c46bf0ce10": {
+      "id": "c8985d38352cf6c46bf0ce10",
+      "url": "https://github.com/jeffshrager/leanhaunt/blob/main/ESSAY.md",
+      "title": "Show HN: Proofs as Plans Revisited in Lean: Solving (Part of) Laird's Haunt",
+      "feed": "hn-model",
+      "publisher": "Hacker News discovery",
+      "evidence": "discovery-only",
+      "publishedAt": "2026-12-20T21:47:15.000Z",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50982167",
+      "signal": {
+        "points": 1,
+        "comments": 0
+      },
+      "channels": [
+        {
+          "id": "hn-model",
+          "url": "https://news.ycombinator.com/item?id=50982167",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:17.158Z",
+      "updatedAt": "2026-12-21T05:38:17.158Z",
+      "revisions": []
+    },
+    "c15f8a2ff676e80a75a9f89a": {
+      "id": "c15f8a2ff676e80a75a9f89a",
+      "url": "https://github.com/yaojingang/AIChat",
+      "title": "yaojingang/AIChat",
+      "feed": "github-new-agents",
+      "publisher": "GitHub repository discovery",
+      "evidence": "discovery-only",
+      "publishedAt": null,
+      "projectCreatedAt": "2026-12-21T00:41:51Z",
+      "discoveryUrl": "https://github.com/yaojingang/AIChat",
+      "signal": {
+        "stars": 83
+      },
+      "channels": [
+        {
+          "id": "github-new-agents",
+          "url": "https://github.com/yaojingang/AIChat",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:19.804Z",
+      "updatedAt": "2026-12-21T05:38:19.804Z",
+      "revisions": []
+    },
+    "8489c3cd1fd8fc12193e53e0": {
+      "id": "8489c3cd1fd8fc12193e53e0",
+      "url": "https://github.com/ming1091/Flint",
+      "title": "ming1091/Flint",
+      "feed": "github-new-agents",
+      "publisher": "GitHub repository discovery",
+      "evidence": "discovery-only",
+      "publishedAt": null,
+      "projectCreatedAt": "2026-12-15T13:53:15Z",
+      "discoveryUrl": "https://github.com/ming1091/Flint",
+      "signal": {
+        "stars": 72
+      },
+      "channels": [
+        {
+          "id": "github-new-agents",
+          "url": "https://github.com/ming1091/Flint",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:19.804Z",
+      "updatedAt": "2026-12-21T05:38:19.804Z",
+      "revisions": []
+    },
+    "0e726c5dab3545c2a63b86a1": {
+      "id": "0e726c5dab3545c2a63b86a1",
+      "url": "https://github.com/starixs/StarDive",
+      "title": "starixs/StarDive",
+      "feed": "github-new-agents",
+      "publisher": "GitHub repository discovery",
+      "evidence": "discovery-only",
+      "publishedAt": null,
+      "projectCreatedAt": "2026-12-16T02:20:42Z",
+      "discoveryUrl": "https://github.com/starixs/StarDive",
+      "signal": {
+        "stars": 66
+      },
+      "channels": [
+        {
+          "id": "github-new-agents",
+          "url": "https://github.com/starixs/StarDive",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:19.804Z",
+      "updatedAt": "2026-12-21T05:38:19.804Z",
+      "revisions": []
+    },
+    "12a7c82687c646673f0d67dd": {
+      "id": "12a7c82687c646673f0d67dd",
+      "url": "https://github.com/Anil-matcha/open-skydive",
+      "title": "Anil-matcha/open-skydive",
+      "feed": "github-active-agents",
+      "publisher": "GitHub repository discovery",
+      "evidence": "discovery-only",
+      "publishedAt": null,
+      "projectCreatedAt": "2023-11-10T07:55:31Z",
+      "discoveryUrl": "https://github.com/Anil-matcha/open-skydive",
+      "signal": {
+        "stars": 4505
+      },
+      "channels": [
+        {
+          "id": "github-active-agents",
+          "url": "https://github.com/Anil-matcha/open-skydive",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:23.224Z",
+      "updatedAt": "2026-12-21T05:38:23.224Z",
+      "revisions": []
+    },
+    "7b6b713c374ce68c89c0fc5e": {
+      "id": "7b6b713c374ce68c89c0fc5e",
+      "url": "https://github.com/amesh-dev/A.ME",
+      "title": "amesh-dev/A.ME",
+      "feed": "github-new-llm",
+      "publisher": "GitHub repository discovery",
+      "evidence": "discovery-only",
+      "publishedAt": null,
+      "projectCreatedAt": "2026-12-08T03:39:41Z",
+      "discoveryUrl": "https://github.com/amesh-dev/A.ME",
+      "signal": {
+        "stars": 105
+      },
+      "channels": [
+        {
+          "id": "github-new-llm",
+          "url": "https://github.com/amesh-dev/A.ME",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:26.926Z",
+      "updatedAt": "2026-12-21T05:38:26.926Z",
+      "revisions": []
+    },
+    "86965e7c921ed47d1797739b": {
+      "id": "86965e7c921ed47d1797739b",
+      "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+      "title": "zhu-j-faceonlive/Chotu-TTS",
+      "feed": "github-new-llm",
+      "publisher": "GitHub repository discovery",
+      "evidence": "discovery-only",
+      "publishedAt": null,
+      "projectCreatedAt": "2026-12-20T07:33:18Z",
+      "discoveryUrl": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+      "signal": {
+        "stars": 105
+      },
+      "channels": [
+        {
+          "id": "github-new-llm",
+          "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:26.926Z",
+      "updatedAt": "2026-12-21T05:38:26.926Z",
+      "revisions": []
+    },
+    "e4d3e908d9aadf5e74b3be9c": {
+      "id": "e4d3e908d9aadf5e74b3be9c",
+      "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
+      "title": "STARMEXXX/rip-gpt-6.3-astra",
+      "feed": "github-new-llm",
+      "publisher": "GitHub repository discovery",
+      "evidence": "discovery-only",
+      "publishedAt": null,
+      "projectCreatedAt": "2026-12-12T17:50:50Z",
+      "discoveryUrl": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
+      "signal": {
+        "stars": 94
+      },
+      "channels": [
+        {
+          "id": "github-new-llm",
+          "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
+          "evidence": "discovery-only"
+        }
+      ],
+      "status": "candidate",
+      "discoveredAt": "2026-12-21T05:38:26.926Z",
+      "updatedAt": "2026-12-21T05:38:26.926Z",
       "revisions": []
     }
   }
