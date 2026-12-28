@@ -12,4 +12,4 @@ You may share and adapt this material, including commercially, under the license
 
 Third-party quotations, images, trademarks, and other materials retain their original rights and terms. A source link does not grant permission to republish its contents.
 
-Software and tooling are licensed separately under the [MIT License](LICENSE).
+Software and tooling are licensed separately under the [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE).

@@ -20,4 +20,4 @@
 - 文档、模板的新增或移动必须同步 README 或其下级入口，并运行 `python3 tools/check_docs.py`。
 - 贡献前确认拥有发布权限。不要提交密钥、非公开材料或未经许可转载的全文。
 
-提交原创内容与数据即表示同意按 [CC BY 4.0](LICENSE-CONTENT.md) 提供该贡献；代码与工具贡献按 [MIT](LICENSE) 提供。保留第三方材料的来源和许可说明。
+提交原创内容与数据即表示同意按 [CC BY 4.0](LICENSE-CONTENT.md) 提供该贡献；代码与工具贡献按 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 提供。保留第三方材料的来源和许可说明。
